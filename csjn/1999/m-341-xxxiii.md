@@ -1,0 +1,91 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 1999-05-27
+expediente: "M. 341. XXXIII"
+caratula: "Recurso de hecho deducido por la de￾mandada en la causa Mastroiani, Ricardo Alfredo c/ Estableci￾miento Modelo Terrabusi Sociedad Anónima de Industria y Co￾mercio"
+id_documento: 4695811
+source: https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=4695811
+source_copy: https://web.archive.org/web/20220405152022id_/https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=4695811
+text_source: text layer of the PDF published by the Secretaría de Jurisprudencia (CSJN)
+---
+M. 341. XXXIII.
+RECURSO DE HECHO
+Mastroiani, Ricardo Alfredo c/ Establecimiento
+Modelo Terrabusi Sociedad Anónima de Industria y
+Comercio.
+Corte Suprema de Justicia de la Nación
+Buenos Aires, 27 de mayo de 1999.
+Vistos los autos: "Recurso de hecho deducido por la de￾mandada en la causa Mastroiani, Ricardo Alfredo c/ Estableci￾miento Modelo Terrabusi Sociedad Anónima de Industria y Co￾mercio", para decidir sobre su procedencia.
+Considerando:
+1°) Que la Sala III de la Cámara Nacional de Ape￾laciones del Trabajo (fs. 447/449, foliatura a la que se hará
+referencia en lo sucesivo) revocó la sentencia de primera
+instancia e hizo lugar a la demanda de diferencias de indem￾nización por despido, con prescindencia del tope establecido
+en el art. 245 de la L.C.T., art. 153 de la ley 24.013. Contra
+dicha sentencia la demandada interpuso el recurso extra￾ordinario (fs. 453/466) cuya denegación (fs. 478) dio origen a
+la queja en examen.
+2°) Que el tribunal a quo sostuvo, ante la impugna￾ción constitucional de la norma citada, que se presentaba un
+"tipo" de inequidad originado en la desproporción entre el
+módulo aplicable y el salario del trabajador. Agregó que la
+garantía constitucional de protección contra el despido arbi￾trario requiere cierta proporcionalidad entre el resarcimiento
+y el ingreso del trabajador despedido, que no puede ser
+inferior al 50% de su salario. Ajustó, pues, el monto de la
+indemnización a los resultados de la aplicación de dicha base.
+3°) Que en la apelación federal (fs. 453/466) la
+-//-
+-//-demandada invoca cuestión federal y arbitrariedad. Sos￾tiene que la cámara se ha apartado de la letra de la ley; que
+en la norma que establece el tope a las indemnizaciones por
+despido no se hacen distinciones respecto de aquellos que, por
+ocupar cargos jerárquicos, están fuera del convenio colectivo
+de trabajo aplicable; aduce que la protección constitucional
+contra el despido arbitrario no exige que necesariamente sea
+tenido en cuenta el ingreso real del trabajador; que dicha
+protección está sujeta a variaciones según las normas que en
+cada caso rijan para reglamentarla, sin que puedan ser materia
+de agravio constitucional, salvo que se incrementen hasta la
+exorbitancia o la reduzcan hasta tornarla irrisoria. Sostiene
+que dicha situación no se presenta en el caso de autos, en el
+que se parte de un módulo de $ 1.054, tomado por el juez de
+primera instancia como base para efectuar el cálculo; ataca la
+utilización de otro tope sin justificación alguna.
+4°) Que el recurso extraordinario fundado en la
+doctrina de la arbitrariedad de sentencias constituye sustento
+suficiente para la procedencia de la apelación federal pues
+los motivos por los que el tribunal se apartó del tope legal y
+su reemplazo por otro no satisfacen las exigencias de
+fundamentación que esta Corte ha especificado en sus pre￾cedentes (Fallos: 236:27; 317:1455).
+5°) Que en efecto, es una afirmación dogmática,
+fundada en la sola voluntad del juzgador la referencia a la
+configuración de "un tipo de inequidad", en tanto no se ha
+desarrollado mínimamente un estudio de los distintos aspec
+-//-
+2M. 341. XXXIII.
+RECURSO DE HECHO
+Mastroiani, Ricardo Alfredo c/ Establecimiento
+Modelo Terrabusi Sociedad Anónima de Industria y
+Comercio.
+Corte Suprema de Justicia de la Nación
+-//-tos de la norma, de los principios que la inspiraron, y
+sin efectuar ninguna evaluación acerca de los intereses
+contrapuestos que el legislador se propuso tutelar al esta￾blecer el tope legal de las indemnizaciones por despido
+arbitrario que, naturalmente, habrá de gravitar sobre los
+empleados de las categorías superiores.
+6°) Que, en tal sentido, la suposición de que la
+garantía constitucional de la protección contra el despido
+arbitrario consiste en el cierto equilibrio entre el resarci￾miento y el ingreso del trabajador despedido y que dicha pro￾porcionalidad no debe ser inferior al 50% del salario consti￾tuye una afirmación infundada y, por lo mismo, un exceso en el
+ejercicio de las facultades judiciales en desmedro de la que
+la Constitución asigna al Congreso, que priva de validez al
+fallo recurrido.
+Se advierte, pues, la relación directa e inmediata
+entre lo resuelto y las garantías constitucionales invocadas
+por el apelante, que exige el art. 15 de la ley 48.
+Por ello, oído el señor Procurador General, se hace lugar
+a la queja, se declara procedente el recurso extraordinario y
+se deja sin efecto la sentencia. Con costas. Vuelvan los autos
+al tribunal de origen a fin que, por quien corresponda, se
+dicte una nueva con arreglo a lo expresado. Reinté
+-//-
+-//- grese el depósito de fs. 1. Agréguese la queja al prin￾cipal, hágase saber y, oportunamente, remítase. JULIO S.
+NAZARENO - EDUARDO MOLINE O'CONNOR - AUGUSTO CESAR BELLUSCIO -
+ENRIQUE SANTIAGO PETRACCHI - ANTONIO BOGGIANO - GUILLERMO A.
+F. LOPEZ - ADOLFO ROBERTO VAZQUEZ.
+ES COPIA
