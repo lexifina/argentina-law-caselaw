@@ -1,0 +1,237 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 1999-06-30
+expediente: "T. 257. XXXIII"
+caratula: "Tantucci, Oscar Ricardo c/ E.N. -M° de Educación y Justicia- s/ empleo público"
+id_documento: 4707441
+source: https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=4707441
+source_copy: https://web.archive.org/web/20260106114244id_/https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=4707441
+text_source: text layer of the PDF published by the Secretaría de Jurisprudencia (CSJN)
+---
+T. 257. XXXIII.
+Tantucci, Oscar Ricardo c/ E.N. -M° de Educación
+y Justicia- s/ empleo público.
+Corte Suprema de Justicia de la Nación
+Buenos Aires, 30 de junio de 1999.
+Vistos los autos: "Tantucci, Oscar Ricardo c/ E.N. -M° de
+Educación y Justicia- s/ empleo público".
+Considerando:
+1°) Que contra el pronunciamiento de la Sala III de
+la Cámara Nacional de Apelaciones en lo Contencioso Admi￾nistrativo Federal que, sin perjuicio de desestimar la apela￾ción de la actora, dejó a salvo el derecho de esa parte a mo￾dificar la modalidad de cobro por la cual había optado con
+anterioridad -"Bonos de Consolidación" emitidos en dólares-,
+la demandada interpuso el recurso extraordinario de fs. 281/
+285, que fue concedido (fs. 290).
+2°) Que, en cuanto se refiere a "la fecha de origen
+de la obligación", destinada a la determinación del tipo de
+cambio a emplear a los fines de la reexpresión del crédito en
+moneda estadounidense, los agravios de la recurrente resultan
+insustanciales, pues pese a que el a quo consideró que
+correspondía estar a la del dictado de la resolución 291/84,
+al desestimar la apelación de la demandante, dejó firme, en
+ese aspecto, la decisión del juez de primera instancia que
+había adoptado -a los fines indicados-, la que correspondía al
+despido del actor; tal lo pretendido por la demandada.
+3°) Que, por el contrario, en lo relativo a la po￾sibilidad de modificar la opción de cobro, derecho reconocido
+por la alzada en favor del actor, el remedio federal fue bien
+concedido pues las quejas de la apelante se vinculan con la
+inteligencia de normas de aquel carácter aplicables al caso -
+ley 23.982 y disposiciones reglamentarias-, y la
+-//-
+-//-decisión apelada fue contraria al derecho que aquella
+parte fundó en sus preceptos. Al respecto, cabe recordar la
+doctrina de esta Corte que sostiene que en la tarea de escla￾recer la inteligencia de las normas de naturaleza federal, el
+Tribunal no se encuentra limitado por las posiciones de la
+cámara ni de las partes, sino que le incumbe realizar una
+"declaratoria sobre el punto disputado", según la interpreta￾ción que rectamente le otorga (Fallos: 307:1457, entre muchos
+otros).
+4°) Que, además, la resolución atacada, aun cuando
+decide acerca de cuestiones suscitadas en el marco del trámite
+de ejecución de sentencia, es equiparable al pronunciamiento
+definitivo exigido por el art. 14 de la ley 48, pues la
+apelante se encuentra impedida en el futuro de replantear sus
+quejas fundadas en el ordenamiento referido, las cuales le
+ocasionan un agravio de imposible reparación ulterior. Sobre
+el particular, es de advertir que la demandante -con pos￾terioridad al fallo recurrido- ha "modificado su opción de
+cobro" (fs. 280), lo cual torna actuales las críticas de la
+recurrente y habilita la intervención del Tribunal desde que
+sus decisiones deben atender las circunstancias existentes al
+momento de su dictado (Fallos: 318:373, consid. 8° y sus citas,
+entre otros)
+5°) Que, ello sentado, corresponde señalar que la ley
+23.982, al disponer una modalidad de cancelación de las
+deudas consolidadas diferente a la que habría de practicarse
+en moneda nacional en la forma, condiciones y plazos contem￾plados en los arts. 6° a 9°, estableció en el art. 10 que:
+-//-
+2T. 257. XXXIII.
+Tantucci, Oscar Ricardo c/ E.N. -M° de Educación
+y Justicia- s/ empleo público.
+Corte Suprema de Justicia de la Nación
+-//-"Alternativamente a la forma de pago prevista, los
+acreedores podrán optar por suscribir a la par, por el importe
+total o parcial de su crédito en moneda nacional los Bonos de
+Consolidación en moneda nacional, cuya emisión autoriza la
+presente ley. Asimismo, podrán optar por recalcular su crédito
+para reexpresarlos (sic) en dólares, valorizando (sic) al tipo
+de cambio vendedor en el mercado libre o su equivalente que
+correspondía a la fecha de origen de la obligación, con el fin
+de suscribir con tal crédito reexpresando (sic) en dólares
+Bonos de Consolidación emitidos en esa moneda. Todo ello en
+las condiciones que determine la reglamentación" (el subrayado
+no pertenece al original).
+6°) Que del texto transcripto se desprende con cla￾ridad que el reconocimiento de una doble opción en favor del
+acreedor de una obligación consolidada no fue acompañado de
+referencia alguna que autorice a imponer a aquél, frente a la
+elección inicial de una de las modalidades de pago previstas,
+una prohibición de abandonarla para recurrir a otra de las
+contempladas en esa disposición. En el silencio guardado por
+el legislador -que, en el caso, debe entenderse como omisión
+jurídicamente decisiva-, no puede sino hallarse la implícita
+aunque inequívoca voluntad de autorizar la modificación de que
+se trata; voluntad que no podría verse desconocida por vía de
+reglamentación sino a través de un exceso en el ejercicio de
+esa facultad. En tal sentido, no sería admisible que las
+"condiciones" determinadas reglamentariamente para el cumpli￾miento de una directiva legal, condujesen, directamente a
+ignorarla.
+-//-
+-//- 7°) Que, sobre el particular, con respecto a los
+decretos 2140/91; 211/92 y 1639/93 no cabe la formulación de
+un reproche de esa naturaleza pues, de su contenido, no
+resulta previsión alguna que permita siquiera inferir que
+pudiera estarle vedado al acreedor modificar la elección de la
+forma de pago originariamente efectuada.
+8°) Que, por el contrario, la resolución 1146 del
+Ministerio de Economía y Obras y Servicios Públicos del 4 de
+octubre de 1993, dictada con invocado apoyo en lo previsto por
+el art. 36 del citado decreto 2140, al desconocer el recto
+sentido que cabe atribuir al silencio del legislador (conf.
+tercer párrafo de sus considerandos) y establecer que "la
+elección de la forma de pago efectuada de acuerdo a lo
+previsto en el art. 10 de la ley 23.982 y los arts. 16 y 18
+del dec. 2140/91, no podrá revocarse, ni modificarse" (art.
+1°), es directamente merecedora del cuestionamiento anterior￾mente apuntado, pues es sabido que cuando una disposición
+reglamentaria desconoce o restringe irrazonablemente derechos
+que la ley reglamentada otorga, o de cualquier modo subvierte
+su espíritu y finalidad, ello contraría la jerarquía normativa
+y configura un exceso en el ejercicio de las atribuciones que
+la propia Constitución concede al Poder Ejecutivo (Fallos:
+318:1707). Idéntica objeción corresponde formular al decreto
+483/95, en tanto en él -confr. art. 8°-, se efectúa un reenvío
+a la citada resolución ministerial.
+9°) Que, precisamente, al tratarse la "consolidación"
+de un régimen excepcional creado por una ley del Congreso que
+-en cuanto al tema en análisis- no establece impedimento
+alguno, debe concluirse necesariamente que,-//-
+3T. 257. XXXIII.
+Tantucci, Oscar Ricardo c/ E.N. -M° de Educación
+y Justicia- s/ empleo público.
+Corte Suprema de Justicia de la Nación
+-//- hasta tanto se produzca la cancelación total de la deuda,
+cualquier limitación que por vía reglamentaria se fije al
+derecho del acreedor de acceder a la modalidad de pago que en
+definitiva le resulte menos perjudicial, aun cuando ello
+importe modificar la alternativa inicialmente elegida, resulta
+inadmisible.
+Tiene dicho el Tribunal al respecto que, como se
+indica en el campo 31 de la planilla de requerimiento de pago
+confeccionada por el propio Estado Nacional, sólo la acredita￾ción de los bonos que correspondan en el Banco Central de la
+República Argentina, en las condiciones correspondientes,
+operará la cancelación total de las obligaciones comprendidas
+y la "renuncia expresa (...) a intentar cualquier acción
+futura, administrativa o judicial en relación con las mismas"
+(conf. causa N.85.XX "Neuquén, Provincia del c/ Hidronor S.A.
+s/ cobro de pesos", consid. 3°, pronunciamiento del 28 de julio
+de 1994), resultando, en ese sentido, "la notificación al
+tribunal de las acreditaciones de los pagos ordenados, (...)
+constancia suficiente de cancelación de la obligación" (art. 4°
+del decreto 1639/93, según texto del art. 2° del decreto
+483/95).
+10) Que, en modo coincidente, toda vez que el or￾denamiento llamado a decidir la cuestión no ha otorgado ca￾rácter irreversible a la elección de una de las opciones en él
+contempladas, tampoco median razones para que -con supuesto
+apoyo en la doctrina de los "actos propios"-, se justifique
+censurar la conducta del acreedor de una obligación
+-//-
+-//-consolidada, quien, al verse sometido a un sistema de
+excepción en orden a la cancelación de aquélla, intenta
+oportunamente -con estricto apego a las posibilidades legal￾mente permitidas- ubicarse en la posición que finalmente le
+sea menos gravosa.
+11) Que, en suma, resulta inapropiado a criterio del
+Tribunal sostener que la actividad seguida hasta aquí por el
+demandante en sede administrativa obste a una reformulación de
+su pedido en lo relativo a la modalidad con que se intenta
+cancelar su acreencia, en tanto y en cuanto, al presente, no
+ha mediado pago alguno por parte del obligado, ni aceptación
+sin reserva por parte del acreedor, que permitan considerarlo
+de otra manera (doc. de la causa N.85.XX, pronunciamiento
+citado).
+Por ello, se declara procedente el recurso extraordinario
+interpuesto con el alcance indicado y se confirma la sentencia
+apelada. Costas de esta instancia por su orden, en atención a
+la dificultad jurídica de la cuestión debatida (art. 68,
+segunda parte, del Código Procesal en lo Civil y Comercial de
+la Nación). Notifíquese y devuélvase. EDUARDO MOLINE O'CONNOR
+- CARLOS S. FAYT - AUGUSTO CESAR BELLUSCIO - ENRIQUE SANTIAGO
+PETRACCHI - ANTONIO BOGGIANO - GUILLERMO A. F. LOPEZ - ADOLFO
+ROBERTO VAZQUEZ (por su voto).
+ES COPIA
+VO-//-
+4T. 257. XXXIII.
+Tantucci, Oscar Ricardo c/ E.N. -M° de Educación
+y Justicia- s/ empleo público.
+Corte Suprema de Justicia de la Nación
+-//-TO DEL SEÑOR MINISTRO DOCTOR DON ADOLFO ROBERTO VAZQUEZ
+Considerando:
+Que el infrascripto coincide con los considerandos 1°
+a 7° del voto de la mayoría.
+8°) Que por el contrario, la resolución 1146/93 del
+Ministerio de Economía y Obras y Servicios Públicos de la
+Nación, en cuanto estableció genéricamente, sin formular
+distingos, el carácter irrevocable e inmodificable de la op￾ción efectuada de acuerdo a lo previsto en el art. 10 de la
+ley 23.982 (art. 1°), como asimismo el art. 8 del decreto
+483/95 que reenvía a las previsiones de dicha resolución
+ministerial, son disposiciones directamente merecedoras del
+cuestionamiento anteriormente apuntado, pues es sabido que
+cuando una norma reglamentaria desconoce o restringe irrazo￾nablemente derechos que la ley reglamentada otorga, o de
+cualquier modo subvierte su espíritu y finalidad, ello
+contraría la jerarquía normativa y configura un exceso en el
+ejercicio de las atribuciones que la propia Constitución
+concede al Poder Ejecutivo (Fallos: 318:1707).
+9°) Que, en modo coincidente, toda vez que el or￾denamiento llamado a decidir la cuestión no ha otorgado ca￾rácter irreversible a la elección de una de las opciones en él
+contempladas, tampoco median razones para que -con supuesto
+apoyo en la doctrina de los "actos propios"-, se justifique
+censurar la conducta del acreedor de una obligación con￾solidada, quien, al verse sometido a un sistema de excepción
+en orden a la cancelación de aquélla,
+-//-
+-//-en orden a la cancelación de aquélla, intenta oportuna￾mente -con estricto apego a las posibilidades legalmente
+permitidas- ubicarse en la posición que finalmente le sea
+menos gravosa.
+10) Que, no obstante, una interpretación que pon￾dere, por una parte, lo ya dicho en el sentido de que la ley
+23.982 no impide la modificación de la opción concretada en
+los términos de su art. 10, y por la otra, la circunstancia de
+hecho referida en los considerandos del decreto 483/95 en
+cuanto a que una eventual modificación de la opción no podría
+ser controlada eficazmente por la administración cuando el
+trámite de acreditación de los bonos de consolidación ingresa
+en la órbita de la Secretaría de Hacienda del Ministerio de
+Obras y Servicios Públicos, lleva al Tribunal a interpretar
+que el citado art. 1° de la resolución 1146/93 resulta
+inaplicable en tanto la documentación atinente al requeri￾miento de pago no hubiera sido completada por ambas partes
+(acreedor y organismo deudor de los enumerados en el art. 2 de
+la ley de consolidación); no así, en cambio, cuando la
+mencionada documentación se encuentra en el estado indicado,
+pues a partir de ese momento el formulario respectivo consti￾tuye el instrumento idóneo para requerir la cancelación de la
+deuda con intervención de la mencionada Secretaría de Estado,
+no siendo razonable que, en tal instancia final, el acreedor
+decida reemplazar la elección formulada.
+Por ello, se declara parcialmente procedente el recurso
+extraordinario interpuesto y, con el alcance indicado, se
+confirma la sentencia apelada. Costas de esta instancia por
+-//-
+5T. 257. XXXIII.
+Tantucci, Oscar Ricardo c/ E.N. -M° de Educación
+y Justicia- s/ empleo público.
+Corte Suprema de Justicia de la Nación
+-//-su orden, en atención a la dificultad jurídica de la
+cuestión debatida (art. 68, segunda parte, del Código Procesal
+Civil y Comercial de la Nación). Notifíquese y devuélvase.
+ADOLFO ROBERTO VAZQUEZ.
+ES COPIA
