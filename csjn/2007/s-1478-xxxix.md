@@ -1,0 +1,321 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 2007-04-10
+expediente: "S. 1478. XXXIX"
+caratula: "Recurso de hecho deducido por la ac￾tora en la causa Soria, Jorge Luis c/ RA y CES S.A. y otro"
+id_documento: 6222671
+source: https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6222671
+source_copy: https://web.archive.org/web/20260209213840id_/https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6222671
+text_source: text layer of the PDF published by the Secretaría de Jurisprudencia (CSJN)
+---
+S. 1478. XXXIX.
+RECURSO DE HECHO
+Soria, Jorge Luis c/ RA y CES S.A. y otro.
+-1-
+Buenos Aires, 10 de abril de 2007
+Vistos los autos: "Recurso de hecho deducido por la ac￾tora en la causa Soria, Jorge Luis c/ RA y CES S.A. y otro",
+para decidir sobre su procedencia.
+Considerando:
+Que la sentencia de primera instancia hizo lugar al
+reclamo del trabajador por indemnización de los daños sufridos
+a consecuencia de un accidente laboral, y condenó al empleador
+y a Provincia Aseguradora de Riesgos del Trabajo S.A. Tomó en
+cuenta, por un lado, que el infortunio se produjo por el
+riesgo o vicio de la máquina traccionadora con la que operaba
+el actor, la cual no contaba con los elementos de protección
+adecuados; en consecuencia, tuvo por responsable a dicho
+empleador en los términos del art. 1113 del Código Civil. Por
+el otro, entendió que la aseguradora no había cumplido con las
+obligaciones impuestas a su cargo por la Ley de Riesgos del
+Trabajo, 24.557, y el decreto 170/96, referentes a la
+seguridad y vigilancia en el lugar de trabajo, "ya que de la
+manera en que se produjo el infortunio (no existen dudas que
+la máquina traccionadora carecía de protección en la zona de
+la polea, cuanto que el estado deficiente del cable provocó el
+'enganche' del guante del actor) implican omisiones a los
+deberes impuestos por la LRT, por lo que resulta responsable
+en los términos del art. 1074 del Código Civil". La Sala I de
+la Cámara Nacional de Apelaciones del Trabajo, con motivo de
+la apelación de la aseguradora, revocó la condena que pesaba
+sobre ésta. Consideró la alzada que, en virtud de lo resuelto
+en los dos antecedentes de esa cámara que citó, "no puede
+responsabilizarse a la citada ART en los términos del art.
+1074 del Código Civil, pues no puede afirmarse que esta última
+puso una causa adecuada o condición relevante del resultado
+dañoso sufrido por el actor. Ello no causó el siniestro, no
+-2-
+constituyó una de sus condiciones de ocurrencia y, por ello,
+no genera responsabilidad por las consecuencias dañosas" en el
+marco de la norma citada. En tales condiciones, la actora
+interpuso recurso extraordinario contra este aspecto de lo
+resuelto, cuya denegación motiva la presente queja.
+Que la aludida apelación es admisible y procedente
+con arreglo a conocida doctrina de esta Corte en materia de
+arbitrariedad de sentencia. En efecto, toda vez que la abso￾lución de Provincia Aseguradora de Riesgos del Trabajo S.A. se
+basó exclusivamente en descartar la relación de casualidad
+entre el daño y la conducta de aquélla en la observancia de
+sus obligaciones, resulta evidente que este desenlace no pudo
+ser alcanzado, válidamente (art. 18 de la Constitución Nacio￾nal), sin el previo examen de las circunstancias de hecho
+propias de la causa. Por lo contrario, tal como se sigue de lo
+expuesto en el párrafo anterior, el fallo atacado se agota en
+conclusiones no precedidas de demostración alguna. En tal
+sentido, dos advertencias se imponen habida cuenta de que el
+fallo también se integra con la remisión a dos pronunciamien￾tos de la cámara. Primeramente, la relativa a que, atento el
+carácter eminentemente fáctico del punto en juego, mal puede
+entenderse que la señalada ausencia de motivación quede sa￾neada por dicha remisión, máxime cuando ésta concierne a otros
+litigios y no se indica, siquiera, el nexo que mediaría entre
+éstos y el presente. En segundo lugar, cabe precisar que,
+dados los términos en que se expidió en el sub examine,
+tampoco podría interpretarse que el a quo ha sostenido, con
+alcance general, que cualquiera fuese el incumplimiento de la
+aseguradora de sus obligaciones en materia de prevención de
+los riesgos derivados del trabajo, ello nunca podría consti￾tuir la causualidad jurídica computable a los fines de su
+responsabilidad. Más aún; de entenderse lo contrario, debería
+S. 1478. XXXIX.
+RECURSO DE HECHO
+Soria, Jorge Luis c/ RA y CES S.A. y otro.
+-3-
+admitirse que el sentenciante incurrió en un apartamiento
+palmario del derecho que juzgó aplicable, al consagrar, me￾diante tal enunciado, una suerte de exención de responsabili￾dad civil, absoluta y permanente, de las aludidas empresas en
+el marco obligacional indicado. Al respecto, es insoslayable
+subrayar que uno de los "objetivos" que caracteriza a la ley
+24.557, es "reducir la siniestralidad laboral a través de la
+prevención" de los riesgos mencionados (art. 1.2.a), a lo que
+suma haber emplazado a los entes aseguradores, entre otros
+sujetos, como "obligados a adoptar las medidas legalmente
+previstas para prevenir eficazmente" dichos riesgos (art. 4.1;
+asimismo: art. 31.1). El decreto reglamentario de la ley
+170/96, a su turno, es más que elocuente en este terreno (vgr.
+arts. 18, 19, 20 y 21; asimismo: arts. 28 y 29).
+Por ello, y lo concordemente dictaminado por la señora
+Procuradora Fiscal subrogante, se hace lugar a la queja y al
+recurso extraordinario, y se deja sin efecto la sentencia
+apelada en cuanto fue materia del agravio examinado a fin
+que, por quien corresponda, se dicte una nueva con arreglo a
+la presente; con costas (art. 68 del Código Procesal Civil y
+Comercial de la Nación). Hágase saber, acumúlese la queja al
+principal y, oportunamente, devuélvase. RICARDO LUIS LOREN￾ZETTI (en disidencia)- ELENA I. HIGHTON de NOLASCO - CARLOS S.
+FAYT (en disidencia)- ENRIQUE SANTIAGO PETRACCHI - JUAN CARLOS
+MAQUEDA - E. RAUL ZAFFARONI - CARMEN M. ARGIBAY (en
+disidencia).
+ES COPIA
+DISI-//-
+-4-
+S. 1478. XXXIX.
+RECURSO DE HECHO
+Soria, Jorge Luis c/ RA y CES S.A. y otro.
+-5-
+-//-DENCIA DEL SEÑOR PRESIDENTE DOCTOR DON RICARDO LUIS
+LORENZETTI Y DEL SEÑOR MINISTRO DOCTOR DON CARLOS S. FAYT
+Considerando:
+1°) Que la sentencia de primera instancia hizo lugar
+al reclamo indemnizatorio por accidente de trabajo y condenó
+solidariamente a RA & CES S.A. y a Provincia Aseguradora de
+Riesgos del Trabajo S.A. Respecto de la primera, empleadora
+del actor, sostuvo que concurrían los extremos del art. 1113
+del Código Civil porque la máquina que operaba el dependiente
+al momento del infortunio carecía de elementos de protección
+adecuados. En base a esta última circunstancia, entendió que
+la aseguradora no había cumplido con las obligaciones a su
+cargo relativas a la seguridad y vigilancia en el lugar de
+trabajo, impuestas por la ley 24.557 y el decreto 170/96. Por
+su parte, la Sala I de la Cámara Nacional de Apelaciones del
+Trabajo, al revocar parcialmente lo resuelto, rechazó la
+demanda contra la aseguradora de riesgos del trabajo, con el
+argumento de que no se alegó ni se probó que el presunto
+incumplimiento haya sido causa adecuada del daño. Contra dicho
+pronunciamiento la parte actora interpuso el recurso
+extraordinario cuya denegación motiva la presente queja.
+2°) Que para descalificar una sentencia por causa de
+arbitrariedad en el razonamiento legal se debe efectuar un
+análisis de los defectos lógicos que justifican tan excepcio￾nalísima conclusión. Esta no tiene por objeto convertir a la
+Corte en un tribunal de tercera instancia ordinaria, ni co￾rregir fallos equivocados o que se reputen tales, sino que
+atiende a cubrir casos de carácter excepcional, en que defi￾ciencias lógicas del razonamiento o una total ausencia de
+fundamento normativo, impida considerar el pronunciamiento de
+los jueces del proceso como la "sentencia fundada en ley" a
+que hacen referencia los arts. 17 y 18 de la Constitución
+-6-
+Nacional (conf. doctrina de Fallos: 311:786; 312:696; 314:
+458; 324:1378, entre muchos otros).
+En ese sentido, la arbitrariedad no puede resultar
+de la sola disconformidad con la solución adoptada, sino que
+requiere la constatación de un apartamiento de los criterios
+mínimos de la argumentación jurídica. Esta última requiere, a
+su vez, que la decisión contenga una precisa descripción de
+los hechos con relevancia normativa, y si no se aplica la
+regla, deben darse las razones por las cuales resulta inapli￾cable, inválida o es corregida por razones de principios
+coherentes y consistentes, que resulten constitucionalmente
+fundados. Es que la magna labor de administrar justicia no se
+basa en la sola voluntad o en el derecho libremente aplicado,
+sino en leyes, ya que nadie está sobre ellas, siendo que
+nuestra Constitución estableció un Poder Judicial integrado
+por jueces que actúan conforme a reglas que la comunidad debe
+conocer, y a las que deben ajustarse para que las soluciones
+sean previsibles, todo lo cual esta Corte debe hacer respetar
+porque constituyen un elemento de la garantía constitucional
+del debido proceso.
+3°) Que la sentencia impugnada decidió que la pre￾sunta omisión de la aseguradora de riesgos del trabajo no es,
+por sí sola, suficiente para generar su responsabilidad civil,
+y que no se ha probado la existencia de un nexo adecuado de
+causalidad. Esta regla se basa en una interpretación legítima
+de la ley, consistente con los precedentes de esta Corte
+Suprema, y coherente con las demás reglas del ordenamiento,
+por lo que no contiene defectos de razonamiento susceptibles
+de conducir a su descalificación como acto jurisdiccional
+válido.
+4°) Que en cuanto a la aplicación de la ley, la
+sentencia diferencia correctamente entre la acción resarcito-
+S. 1478. XXXIX.
+RECURSO DE HECHO
+Soria, Jorge Luis c/ RA y CES S.A. y otro.
+-7-
+ria derivada de la ley de riesgos del trabajo y la que se basa
+en la opción por la acción civil.
+En el primer sentido, la ley 24.557 establece que la
+Aseguradora de Riesgos del Trabajo está obligada a adoptar las
+medidas legalmente previstas para prevenir eficazmente los
+riesgos laborales. Es una finalidad prioritaria, tanto de la
+ley como del sistema en general, la prevención de los ac￾cidentes y la reducción de la siniestralidad (art. 1, ítem 2.,
+ap. a), de la ley 24.557) y por ello se obliga a las ase￾guradoras de riesgos del trabajo a adoptar las medidas legal￾mente previstas para prevenir eficazmente los riesgos del
+trabajo y se las habilita para que se incluya en el contrato
+respectivo los compromisos de cumplimiento de la normativa
+sobre higiene y seguridad pactados entre la aseguradora y el
+empleador (art. 4, ítem 1, párrafo 1°). El deber de prevención
+eficaz implica conductas específicas de asesoramiento (decreto
+170/96), de control de las medidas sugeridas, y de denuncia de
+los incumplimientos en que incurra el empleador por ante el
+ente de superintendencia.
+El incumplimiento del referido deber legal tiene
+consecuencias específicas dentro del aludido microsistema
+normativo, siendo legítimo que se carguen a la aseguradora los
+riesgos derivados de una previsión ineficaz, ya que su
+obligación está descripta con precisión y es congruente con el
+límite indemnizatorio, todo lo cual permite el aseguramiento.
+Pero cuando se ejercita la opción por la acción de
+derecho común, debe aplicarse el régimen indemnizatorio pre￾visto en el Código Civil. Ello es así, porque un mismo hecho
+dañoso puede dar lugar a acciones diversas que el derecho pone
+a disposición de la víctima, de carácter penal, civil, o
+laboral. Entre las pretensiones con finalidad resarcitoria del
+daño causado, debe distinguirse aquella que, fundada en el
+-8-
+sistema de riesgos del trabajo tiene una lógica legislativa
+transaccional, puesto que facilita la acción al establecer
+presunciones de autoría y causalidad, pero limita la indemni￾zación a los fines de facilitar la asegurabilidad. En cambio,
+la acción civil se basa en la exigencia de la prueba de los
+presupuestos de su procedencia y, como contrapartida, hay
+reparación plena. También en este último campo hay diferencias
+ostensibles entre una acción fundada en el ámbito contractual
+o extracontractual, o si se invocan daños causados al
+trabajador por una cosa, por el ambiente, o por un producto
+elaborado.
+Frente a este amplio panorama, el derecho puede
+permitir la opción entre diferentes regímenes legales, o la
+acumulación, supuesto en el cual la víctima puede promover una
+acción y utilizar las reglas de otras si le resultan con￾venientes.
+En el presente caso se trata del ejercicio de una
+opción y es una decisión que el actor realiza voluntariamente
+y no puede señalarse que al respecto exista hiposuficiencia
+alguna, ya que hay elementos jurídicos claros que brinda el
+ordenamiento y una información accesible a bajo costo. Una vez
+que el actor selecciona la acción, el juez puede delimitar la
+pretensión calificándola, es decir, eligiendo la norma
+aplicable frente a los hechos expuestos, pero no puede susti￾tuirlo en la decisión que el legislador dejó en el ámbito de
+su facultad.
+El juicio de calificación no puede afectar los de￾rechos del debido proceso, cambiando por vía pretoriana la
+pretensión que ya ha contestado la demandada, ni tampoco uti￾lizar reglas pertenecientes a distintos ámbitos desarticulando
+la lógica de la ley. Esto último es particularmente claro en
+todo el derecho comparado y en los diversos subsistemas de
+S. 1478. XXXIX.
+RECURSO DE HECHO
+Soria, Jorge Luis c/ RA y CES S.A. y otro.
+-9-
+reparación que prevé el ordenamiento legal argentino, en los
+cuales el derecho común cumple el rol de fuente complementa￾ria, pero no sustitutiva.
+Esta Corte ha señalado con vigor que la protección
+del trabajador y la igualdad constitucional no pueden ser
+limitadas de modo que el derecho se frustre, y por esta razón
+es que se declaró la inconstitucionalidad del art. 39.1 de la
+ley de riesgos del trabajo y se habilitó la acción civil
+(causa "Aquino", registrada en Fallos: 327:3753). Pero una vez
+que se opta por esa acción, debe aplicarse el régimen del
+Código Civil y no es admisible la acumulación de un sistema
+basado en la seguridad social con uno civil, en distintos
+aspectos y según convenga en el caso. El derecho vigente no
+permite esa vía y la misma tampoco es razonable al fracturar
+todo esquema de previsibilidad.
+5°) Que en el ejercicio de la acción civil el actor
+debe probar los presupuestos de la misma, que incluyen tanto
+el acto ilícito, la imputación, así como el nexo causal con el
+daño. El actor menciona que la aseguradora no ha inspeccionado
+a la empresa asegurada y de ello pretende que se la condene a
+reparar la totalidad del daño causado por una máquina de
+propiedad de su empleador. En el derecho civil vigente se
+requiere la demostración de un nexo adecuado de causalidad
+entre la omisión y el daño, lo que, si bien puede ser motivo
+de una amplia interpretación, no puede ser ignorado, ya que
+nadie puede ser juzgado conforme a criterios que no sean los
+de la ley.
+6°) Que la regla mencionada es consistente con los
+precedentes de esta Corte (Fallos: 325:3265). En la mencionada
+decisión se trató de un caso análogo. La alzada, al revocar la
+sentencia de primera instancia, rechazó la demanda dirigida
+contra "Mapfre Aconcagua ART S.A." por considerar, en
+-10-
+sustancia, que el incumplimiento por parte de la aseguradora
+de las obligaciones y cargas en materia de prevención y
+vigilancia y la omisión de efectuar recomendaciones Cen ese
+caso acerca del uso de cinturón de seguridadC no alcanzaban
+para responsabilizarla, toda vez que el siniestro había ocu￾rrido por causas eminentemente físicas que no se hubieran
+evitado con el despliegue de actividad cuya falta se repro￾chaba. Máxime, cuando no tenía el deber de vigilar cotidiana￾mente la labor durante toda la jornada, ni instruir sobre el
+modo de realizarla careciendo de la potestad de impedirlas en
+hipótesis de riesgo. Como se observa, en aquellas actuaciones
+se debatía el punto primordial de la presente litis, esto es,
+la responsabilidad de las aseguradoras de riesgos del trabajo
+por el deficiente ejercicio del deber de control en materia de
+higiene y seguridad.
+La Corte desestimó las presentaciones directas por
+denegación de los recursos extraordinarios deducidos por la
+actora y por el señor defensor público. Ello, por entender que
+se configuraba un supuesto de arbitrariedad y el caso no
+superaba los requerimientos del art. 280 del Código Procesal
+Civil y Comercial de la Nación.
+Aun cuando se afirme que el Estado ha delegado en
+las aseguradoras de riesgos del trabajo el control de policía,
+tampoco puede derivarse de ello la responsabilidad, ya que el
+Estado no responde por los accidentes de este tipo. No hay en
+el derecho vigente una responsabilidad civil del Estado por
+todos los accidentes en los cuales se verifique una omisión de
+control abstracta, sin que se acredite el nexo causal. Por
+otra parte, el Estado Nacional no puede delegar un poder de
+policía estatal que recae en las provincias (art. 126 de la
+Constitución Nacional).
+Por ello, y habiendo dictaminado la señora Procuradora
+S. 1478. XXXIX.
+RECURSO DE HECHO
+Soria, Jorge Luis c/ RA y CES S.A. y otro.
+-11-
+Fiscal subrogante, se desestima la queja. Notifíquese y, pre￾via devolución de los autos principales, archívese. RICARDO
+LUIS LORENZETTI - CARLOS S. FAYT.
+ES COPIA
+DISI-//-
+-
+1
+2
+-
+S. 1478. XXXIX.
+RECURSO DE HECHO
+Soria, Jorge Luis c/ RA y CES S.A. y otro.
+-13-
+-//-DENCIA DE LA SEÑORA MINISTRA DOCTORA DOÑA CARMEN M.
+ARGIBAY
+Considerando:
+Que el recurso extraordinario, cuya denegación dio
+origen a esta presentación directa, es inadmisible (art. 280
+del Código Procesal Civil y Comercial de la Nación).
+Por ello, y oída la señora Procuradora Fiscal subrogante,
+se desestima la queja. Notifíquese y, previa devolución de los
+autos principales, archívese. CARMEN M. ARGIBAY.
+ES COPIA
+Recurso de hecho interpuesto por Soria, Jorge Luis, representado por el Dr. Martín
+Wernicke
+Tribunal de origen: Cámara Nacional de Apelaciones del Trabajo, Sala I
