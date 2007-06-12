@@ -1,0 +1,230 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 2007-06-12
+expediente: "C. 4154. XXXVIII"
+caratula: "Recurso de hecho deducido por la ac￾tora en la causa Cachambi, Santos c/ Ingenio Río Grande S.A."
+id_documento: 6292231
+source: https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6292231
+source_copy: https://web.archive.org/web/20220405152034id_/https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6292231
+text_source: text layer of the PDF published by the Secretaría de Jurisprudencia (CSJN)
+---
+C. 4154. XXXVIII.
+RECURSO DE HECHO
+Cachambi, Santos c/ Ingenio Río Grande S.A.
+-1-
+Buenos Aires, 12 de junio de 2007
+Vistos los autos: "Recurso de hecho deducido por la ac￾tora en la causa Cachambi, Santos c/ Ingenio Río Grande S.A.",
+para decidir sobre su procedencia.
+Considerando:
+1°) Que el trabajador reclamó a la demandada, su
+empleadora, indemnización por la incapacidad permanente que
+dice sufrir a consecuencia de un accidente laboral, con base
+en el derecho civil; para ello, planteó la inconstitucionali￾dad del art. 39, inc. 1, de la Ley de Riesgos del Trabajo,
+24.557. La demanda fue rechazada por la Sala II del Tribunal
+del Trabajo local, lo que originó el recurso de inconstitu￾cionalidad del actor, que resultó desestimado por el Superior
+Tribunal de Justicia de la Provincia de Jujuy. Sostuvo este
+último que el actor, como consecuencia del siniestro invocado,
+"percibió de La Caja A.R.T., en su calidad de aseguradora del
+empleador, los montos de los que da cuenta el informe pericial
+contable de fs. 375/380 así como las constancias de fs.
+109/110, con arreglo a las prescripciones de la ley de riegos
+del trabajo". Acotó, asimismo, que la prueba apreciada por la
+Sala "resultaba idónea para acreditar" el señalado extremo, y
+puso énfasis en las que ésta indicó como "c, f y g". Con
+arreglo a ello, concluyó, no sin cita de jurisprudencia de
+esta Corte, en que el acogimiento al régimen de la citada ley
+que se seguía de la comprobación anterior, impedía el
+posterior cuestionamiento constitucional de aquél. Contra
+dicha sentencia el vencido interpuso recurso extraordinario,
+cuya denegación motiva esta queja.
+2°) Que la aludida apelación es admisible, pues
+satisface todos los recaudos requeridos a tal fin. Esto es
+así, en cuanto el requisito de cuestión federal, toda vez que
+el fallo atacado es arbitrario, de manera inequívoca y mani-
+-2-
+fiesta, produciendo un agravio trascendente en los términos
+del art. 280 del Código Procesal Civil y Comercial de la Na￾ción, dado que frustra la pretensión tendiente a que la ma￾gistratura judicial ejerza una de sus funciones más eminentes,
+como lo es el control de constitucionalidad de las leyes,
+tributario del principio de supremacía de la Constitución
+Nacional.
+3°) Que ello se explica por un doble orden de con￾sideraciones, sin necesidad de abrir juicio sobre los alcances
+de la doctrina sobre el voluntario sometimiento a las leyes en
+supuestos como el sub examine. En efecto, por un lado, las
+mentadas "constancias de fs. 109/110" Cque son las mismas que
+las correspondientes a la prueba cC no acreditan de ninguna
+manera que el actor "percibió" importe alguno. Por el otro,
+del "informe pericial contable" Cque no es otro que la prueba
+g, y con el que se relaciona la fC tampoco surge que lo
+percibido por esta última parte fuese en concepto de la
+indemnización por incapacidad permanente, que es la materia de
+este litigio, sino en el de "haberes por ACCIDENTE s/ ley
+24.557". Al respecto, dado que el sentenciante ha invocado
+jurisprudencia de la Corte, es oportuno recordar que, según
+ésta, el sometimiento de una persona a determinados preceptos
+de una ley no implica, necesariamente, su inhabilidad para
+impugnar otros del mismo cuerpo legal salvo que, entre unos y
+otros, exista interdependencia (Fallos: 175:262).
+4°) Que, en tales condiciones, el pronunciamiento en
+juego entraña un apartamiento palmario de todos los elementos
+de prueba en los que pretendió encontrar apoyo, circunstancia
+que, con arreglo a conocida doctrina del Tribunal, lo
+descalifica por violatorio del derecho de defensa en juicio
+tutelado por el art. 18 de la Constitución Nacional.
+5°) Que, finalmente, dado que el a quo, si bien a
+C. 4154. XXXVIII.
+RECURSO DE HECHO
+Cachambi, Santos c/ Ingenio Río Grande S.A.
+-3-
+modo de obiter dictum, agregó que la constitucionalidad del
+citado art. 39, inc. 1, había sido declarada por esta Corte en
+el caso "Gorosito", corresponde advertir, con análogos
+alcances, que el 21 de septiembre de 2004, el Tribunal dictó
+la sentencia "Aquino" (Fallos: 327:3753).
+Por ello, y lo concordemente dictaminado por el señor
+Procurador Fiscal, se hace lugar a la queja, se declara admi￾sible el recurso extraordinario y se deja sin efecto la sen￾tencia apelada a fin que, por quien corresponda, sea dictada
+una nueva con arreglo a la presente, con costas (art. 68 del
+Código Procesal Civil y Comercial de la Nación). Agréguese la
+queja al principal, hágase saber y, oportunamente, devuélvase.
+ELENA I. HIGHTON de NOLASCO (según su voto)- CARLOS S. FAYT -
+ENRIQUE SANTIAGO PETRACCHI - JUAN CARLOS MAQUEDA (según su
+voto)- E. RAUL ZAFFARONI - CARMEN M. ARGIBAY (en disidencia
+parcial).
+ES COPIA
+VO-//-
+-4-
+C. 4154. XXXVIII.
+RECURSO DE HECHO
+Cachambi, Santos c/ Ingenio Río Grande S.A.
+-5-
+-//-TO DE LA SEÑORA VICEPRESIDENTA DOCTORA DOÑA ELENA I.
+HIGHTON de NOLASCO
+Considerando:
+Que las cuestiones debatidas en el sub lite son
+sustancialmente idénticas a las tratadas en la causa
+L.334.XXXIX "Llosco, Raúl c/ Irmi S.A.", sentencia de la fecha
+(voto de la jueza Highton de Nolasco), a las que cabe
+remitirse para evitar repeticiones innecesarias.
+Por ello, y oído el señor Procurador Fiscal, se hace
+lugar a la queja, se declara admisible el recurso extraordi￾nario y se deja sin efecto la sentencia apelada. Con costas.
+Vuelvan los autos al tribunal de origen a fin de que, por
+quien corresponda, se dicte nuevo pronunciamiento con arreglo
+a lo resuelto. Agréguese la queja al principal. Hágase saber
+y, oportunamente, remítase. ELENA I. HIGHTON de NOLASCO.
+ES COPIA
+VO-//-
+-6-
+C. 4154. XXXVIII.
+RECURSO DE HECHO
+Cachambi, Santos c/ Ingenio Río Grande S.A.
+-7-
+-//-TO DEL SEÑOR MINISTRO DOCTOR DON JUAN CARLOS MAQUEDA
+Considerando:
+1°) Que el trabajador reclamó a la demandada, su
+empleadora, indemnización por la incapacidad permanente que
+dice sufrir a consecuencia de un accidente laboral, con base
+en el derecho civil; para ello, planteó la inconstitucionali￾dad del art. 39, inc. 1, de la Ley de Riesgos del Trabajo,
+24.557. La demanda fue rechazada por la Sala II del Tribunal
+del Trabajo local, lo que originó el recurso de inconstitu￾cionalidad del actor, que resultó desestimado por el Superior
+Tribunal de Justicia de la Provincia de Jujuy. Sostuvo este
+último que el actor, como consecuencia del siniestro invocado,
+"percibió de La Caja A.R.T., en su calidad de aseguradora del
+empleador, los montos de los que da cuenta el informe pericial
+contable de fs. 375/380 así como las constancias de fs.
+109/110, con arreglo a las prescripciones de la ley de riegos
+del trabajo". Acotó, asimismo, que la prueba apreciada por la
+Sala "resultaba idónea para acreditar" el señalado extremo, y
+puso énfasis en las que ésta indicó como "c, f y g". Con
+arreglo a ello, concluyó, no sin cita de jurisprudencia de
+esta Corte, en que el acogimiento al régimen de la citada ley
+que se seguía de la comprobación anterior, impedía el
+posterior cuestionamiento constitucional de aquél. Contra
+dicha sentencia el vencido interpuso recurso extraordinario,
+cuya denegación motiva esta queja.
+2°) Que la aludida apelación es admisible, pues
+satisface todos los recaudos requeridos a tal fin. Esto es
+así, en cuanto el requisito de cuestión federal, toda vez que
+el fallo atacado es arbitrario, de manera inequívoca y mani￾fiesta, produciendo un agravio trascendente en los términos
+del art. 280 del Código Procesal Civil y Comercial de la Na￾ción, dado que frustra la pretensión tendiente a que la ma-
+-8-
+gistratura judicial ejerza una de sus funciones más eminentes,
+como lo es el control de constitucionalidad de las leyes,
+tributario del principio de supremacía de la Constitución
+Nacional.
+3°) Que ello se explica por un doble orden de con￾sideraciones, sin necesidad de abrir juicio sobre los alcances
+de la doctrina sobre el voluntario sometimiento a las leyes en
+supuestos como el sub examine. En efecto, por un lado, las
+mentadas "constancias de fs. 109/110" Cque son las mismas que
+las correspondientes a la prueba cC no acreditan de ninguna
+manera que el actor "percibió" importe alguno. Por el otro,
+del "informe pericial contable" Cque no es otro que la prueba
+g, y con el que se relaciona la fC tampoco surge que lo
+percibido por esta última parte fuese en concepto de la
+indemnización por incapacidad permanente, que es la materia de
+este litigio, sino en el de "haberes por ACCIDENTE s/ ley
+24.557". Al respecto, dado que el sentenciante ha invocado
+jurisprudencia de la Corte, es oportuno recordar que, según
+ésta, el sometimiento de una persona a determinados preceptos
+de una ley no implica, necesariamente, su inhabilidad para
+impugnar otros del mismo cuerpo legal salvo que, entre unos y
+otros, exista interdependencia (Fallos: 175:262).
+Ello, trasladado al ámbito de la ley 24.557, reque￾ría un escrutinio estricto de la conducta del trabajador a
+efectos de determinar si, efectivamente, las circunstancias en
+cuyo marco invocó ciertos preceptos o ejerció ciertos derechos
+propios de ese régimen legal Cal cual, en principio, tenía la
+obligación de sujetarseC autorizaban a considerar que actuó en
+forma incompatible con la posterior promoción de un reclamo
+judicial basado en la inconstitucionalidad de la norma que,
+dentro del mismo régimen, exime de responsabilidad civil al
+empleador (art. 39, inc. 1).
+C. 4154. XXXVIII.
+RECURSO DE HECHO
+Cachambi, Santos c/ Ingenio Río Grande S.A.
+-9-
+4°) Que, en tales condiciones, el pronunciamiento en
+juego entraña un apartamiento palmario de todos los elementos
+de prueba en los que pretendió encontrar apoyo, circunstancia
+que, con arreglo a conocida doctrina del Tribunal, lo
+descalifica por violatorio del derecho de defensa en juicio
+tutelado por el art. 18 de la Constitución Nacional.
+5°) Que, finalmente, dado que el a quo, si bien a
+modo de obiter dictum, agregó que la constitucionalidad del
+citado art. 39, inc. 1, había sido declarada por esta Corte en
+el caso "Gorosito", corresponde advertir, con análogos
+alcances, que el 21 de septiembre de 2004, el Tribunal dictó
+la sentencia "Aquino" (Fallos: 327:3753).
+Por ello, y lo concordemente dictaminado por el señor
+Procurador Fiscal, se hace lugar a la queja, se declara admi￾sible el recurso extraordinario y se deja sin efecto la sen￾tencia apelada a fin que, por quien corresponda, sea dictada
+una nueva con arreglo a la presente, con costas (art. 68 del
+Código Procesal Civil y Comercial de la Nación). Agréguese la
+queja al principal, hágase saber y, oportunamente, devuélvase.
+JUAN CARLOS MAQUEDA.
+ES COPIA
+DISI-//-
+-
+1
+0
+-
+C. 4154. XXXVIII.
+RECURSO DE HECHO
+Cachambi, Santos c/ Ingenio Río Grande S.A.
+-11-
+B//-DENCIA PARCIAL DE LA SEÑORA MINISTRA DOCTORA DOÑA CARMEN
+M. ARGIBAY
+Considerando:
+Que las cuestiones debatidas en el sub lite son
+sustancialmente análogas a las tratadas en la causa
+L.334.XXXIX "Llosco, Raúl c/ Irmi S.A.", sentencia de la fecha
+(disidencia parcial de la jueza Argibay), a las que cabe
+remitirse por razón de brevedad.
+Por ello, y oído el señor Procurador Fiscal, se hace
+lugar a la queja, se declara admisible el recurso extraordi￾nario y, se deja sin efecto el pronunciamiento recurrido con
+el alcance indicado. Vuelvan los autos al tribunal de origen a
+fin de que, por medio de quien corresponda, se dicte un nuevo
+fallo con arreglo a lo dispuesto en el presente. Agréguese la
+queja. Notifíquese y remítase. CARMEN M. ARGIBAY.
+ES COPIA
+Recurso de hecho interpuesto por la parte actora (Cachambi, Santos), representada
+por la Dra. María Leonor Bernal
+Tribunal de origen: Superior Tribunal de Justicia de Jujuy
+Tribunales que intervinieron con anterioridad: Sala II del Tribunal del Trabajo de
+la Provincia de Jujuy
