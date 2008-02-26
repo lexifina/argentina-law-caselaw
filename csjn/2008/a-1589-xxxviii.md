@@ -1,0 +1,307 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 2008-02-26
+expediente: "A. 1589. XXXVIII"
+caratula: ""
+id_documento: 6393021
+source: https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6393021
+source_copy: https://web.archive.org/web/20220308055008id_/https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6393021
+text_source: text layer of the PDF published by the Secretaría de Jurisprudencia (CSJN)
+---
+A. 1589. XXXVIII.
+RECURSO DE HECHO
+Ajis de Caamaño, María Rosa y otros c/
+Lubeko S.R.L. y/o Yacimientos Petrolíferos
+Fiscales S.A.
+-1-
+Buenos Aires, 26 de febrero de 2008
+Vistos los autos: ARecurso de hecho deducido por Yaci￾mientos Petrolíferos Fiscales S.A. en la causa Ajis de Caama￾ño, María Rosa y otros c/ Lubeko S.R.L. y/o Yacimientos Pe￾trolífero Fiscales S.A.@, para decidir sobre su procedencia.
+Considerando:
+Que el recurso extraordinario, cuya denegación dio
+origen a esta queja, es inadmisible (art. 280 del Código Pro￾cesal Civil y Comercial de la Nación).
+Por ello, se desestima la queja. Declárase perdido el
+depósito de fs. 34. Devuélvanse los autos principales. Hágase
+saber y, oportunamente, archívese. RICARDO LUIS LORENZETTI (en
+disidencia)- ELENA I. HIGHTON de NOLASCO - CARLOS S. FAYT (en
+disidencia) - ENRIQUE SANTIAGO PETRACCHI - JUAN CARLOS MAQUEDA
+(en disidencia)- E. RAUL ZAFFARONI - CARMEN M. ARGIBAY.
+ES COPIA
+DISI-//-
+-2-
+A. 1589. XXXVIII.
+RECURSO DE HECHO
+Ajis de Caamaño, María Rosa y otros c/
+Lubeko S.R.L. y/o Yacimientos Petrolíferos
+Fiscales S.A.
+-3-
+-//-DENCIA DEL SEÑOR PRESIDENTE DOCTOR DON RICARDO LUIS
+LORENZETTI Y DEL SEÑOR MINISTRO DOCTOR DON CARLOS S. FAYT
+Considerando:
+1°) Que la Cámara Federal de Apelaciones de Comodoro
+Rivadavia, al revocar, por mayoría, la sentencia de primera
+instancia, condenó solidariamente a Yacimientos Petrolíferos
+Fiscales Sociedad Anónima al pago de créditos indemnizatorios
+y salariales reclamados por un grupo de trabajadores contra su
+empleadora. Para así decidir consideró que sólo en virtud de
+una artificiosa segmentación de las actividades que el
+empresario debe organizar para alcanzar la finalidad que
+persigue puede concebirse a la limpieza como algo diferente a
+la conjunción de tareas dirigidas al debido funcionamiento de
+la empresa. Expresó que aquellas actividades fueron habituales
+y permanentes y por lo tanto causan una responsabilidad
+solidaria con fundamento en el art. 30 de la ley 20.744.
+2°) Que contra dicho pronunciamiento la codemandada
+vencida interpuso el recurso extraordinario cuya denegación
+motivó la presente queja. Que los agravios de la apelante
+suscitan cuestión federal bastante para su consideración por
+la vía intentada, pues lo resuelto no constituye una deriva￾ción razonada del derecho vigente con aplicación a las cir￾cunstancias comprobadas de la causa.
+3°) Que para descalificar una sentencia por causa de
+arbitrariedad en el razonamiento legal se debe efectuar un
+análisis de los defectos lógicos que justifican tan excepcio￾nalísima conclusión. En tal sentido, la arbitrariedad no puede
+resultar de la sola disconformidad con la solución adoptada,
+sino que requiere la constatación de un apartamiento de los
+criterios mínimos de la argumentación jurídica. Esta última
+requiere, a su vez, que la decisión contenga una precisa
+-4-
+descripción de los hechos con relevancia normativa, y si no se
+aplica la regla, deben darse las razones por las cuales
+resulta inaplicable, inválida o es corregida por razones de
+principios coherentes y consistentes, que resulten constitu￾cionalmente fundados. Es que la magna labor de administrar
+justicia no se basa en la sola voluntad o en el derecho li￾bremente aplicado sino en leyes, ya que nadie está sobre
+ellas, siendo que nuestra Constitución estableció un Poder
+Judicial integrado por jueces que actúan conforme a reglas que
+la comunidad debe conocer, y a las que deben ajustarse para
+que las soluciones sean previsibles, todo lo cual esta Corte
+debe hacer respetar porque constituye un elemento de la
+garantía constitucional del debido proceso.
+4°) Que en el caso se trata de determinar si una
+persona jurídica que tiene por actividad principal la venta de
+productos vinculados con la explotación del petróleo, debe
+responder por las deudas laborales de la empresa que contrate
+para la limpieza de su local. Para este supuesto de hecho
+resulta aplicable el art. 30 de la Ley de Contrato de Trabajo,
+conforme con el cual quienes cedan total o parcialmente a otro
+el establecimiento o explotación habilitado a su nombre,
+contraten o subcontraten, cualquiera sea el acto que le dé
+origen, trabajos o servicios correspondientes a la actividad
+normal y específica propia del establecimiento, dentro o fuera
+de su ámbito, deben exigir el adecuado cumplimiento de las
+normas relativas al trabajo y los organismos de seguridad
+social y son solidariamente responsables por tales obligacio￾nes.
+Que en consecuencia corresponde establecer si la
+decisión impugnada está dentro del campo de las opciones in￾terpretativas legítimas o, por el contrario, no constituye una
+A. 1589. XXXVIII.
+RECURSO DE HECHO
+Ajis de Caamaño, María Rosa y otros c/
+Lubeko S.R.L. y/o Yacimientos Petrolíferos
+Fiscales S.A.
+-5-
+derivación razonada de la regla de derecho aplicable.
+5E) Que el fundamento de la norma mencionada es el
+principio protectorio de los derechos del trabajador, que
+recepta la Constitución Nacional y ha sido aplicado reitera￾damente por esta Corte (Fallos: 315:1059, 1216; 316:3199;
+319:3040; 327:3677, 3753, 4607, entre muchos otros). La refe￾rida tutela se concreta, en este caso, en una regla de derecho
+que establece la solidaridad obligacional pasiva, con la
+finalidad de ampliar la garantía respecto del crédito del
+trabajador.
+6°) Que la ley vigente establece un primer requisito
+que es la existencia de un supuesto delimitado por subcon￾tratación o contratación de trabajos o servicios que corres￾pondan a su actividad normal y específica. En el presente
+caso, no se trata de cesión total o parcial del estableci￾miento ni tampoco de subcontrato, sino de la simple contrata￾ción de servicios prestados por un tercero. En la cesión del
+establecimiento se trata de una modificación subjetiva por
+cambio de la figura del empleador, pero los créditos y deudas
+se transmiten como una posición contractual global, lo que
+justifica la solidaridad pasiva del cedente y del cesionario.
+En el subcontrato, hay un contrato principal y uno derivado lo
+que permite al acreedor del subcontratista accionar contra el
+deudor del contrato principal, dada la coincidencia de objetos
+y dependencia unilateral.
+En cambio, cuando se trata de un contrato que cele￾bra una parte con otra, la regla es que no hay acción directa
+de los empleados de la segunda respecto de la primera, porque
+se aplica el principio del efecto relativo de las convenciones
+privadas. Un contratante racional y razonable espera que no
+responderá por las deudas que la otra parte contraiga con
+-6-
+terceros, y ése es el principio que la ley adopta como regla
+(art. 1195 del Código Civil).
+La relación entre la regla general del derecho común
+y su apartamiento previsto en la norma especial, lleva a la
+conclusión indubitable de que, como toda excepción, es de
+interpretación estricta y por lo tanto no es aplicable la
+analogía ni la interpretación extensiva.
+Examinada la cuestión dentro del derecho laboral, es
+evidente que el citado art. 30 contempla supuestos que guardan
+una coherencia interna derivada de la finalidad del
+legislador, y por ello es necesario interpretar que la con￾tratación en el caso de una actividad normal y específica,
+debe tener alguna relación con los supuestos de subcontrato,
+es decir, con actividades propias que se delegan con depen￾dencia unilateral. La lógica de esta norma es evidente, ya que
+no es posible responsabilizar a un sujeto por las deudas
+laborales que tengan las empresas que contrate, aunque los
+bienes o servicios sean necesarios o coadyuvantes para la
+actividad que desempeñe, porque en tal caso habría de respon￾der por las deudas laborales de los proveedores de luz, telé￾fono, aire acondicionado, informática, publicidad, servicios
+educativos, alimentación, vigilancia, gerenciamiento, y muchos
+otros. Ello es más evidente si se analiza la situación desde
+la perspectiva del prestador de un servicio de limpieza que lo
+brinde a diferentes empresas con objetos disímiles, resultando
+absurdo señalar que en todos esos casos hay objeto normal y
+específico.
+Una interpretación laxa borraría toda frontera entre
+la delegación laboral, en la que predomina el control sobre el
+hacer de la persona, con los vínculos de colaboración
+gestoria, en los que el control, aunque existe, es sobre la
+A. 1589. XXXVIII.
+RECURSO DE HECHO
+Ajis de Caamaño, María Rosa y otros c/
+Lubeko S.R.L. y/o Yacimientos Petrolíferos
+Fiscales S.A.
+-7-
+prestación. La subordinación jurídica, económica y técnica del
+trabajador se dan, en el caso, respecto del prestador del
+servicio de limpieza, quien, por otra parte, es el titular del
+interés, lo que es claramente diferente de la delegación
+gestoria en la que no se da ninguno de esos elementos.
+Por lo tanto, en los supuestos de contratos con
+terceros, la solidaridad se produce cuando se trata de una
+actividad normal y específica, entendiéndose por tal aquélla
+que se encuentra dentro de los límites del objeto de la acti￾vidad empresarial de que se trate, representando una unidad
+técnica de ejecución y siendo inherente al proceso de produc￾ción o comercialización. Fuera de ello debe aplicarse el
+principio del efecto relativo de los contratos y no hay res￾ponsabilidad alguna.
+Esta calificación es relevante y no ha sido preci￾sada por el fallo en recurso, con lo cual extendió ilegítima￾mente la interpretación, ya que subsumió en la regla un su￾puesto de hecho no previsto por ella.
+7E) Que además de la calificación estricta, es ne￾cesario señalar que la redacción actual del art. 30 de la ley
+20.744, establece que existe solidaridad cuando se constata el
+incumplimiento de un deber de control por parte del con￾tratista. Este es un segundo elemento cuya existencia debe ser
+probada para que la solidaridad tenga efecto, según la norma
+vigente, y ello no ha sido siquiera mencionado en el caso.
+Este requisito es relevante, toda vez que, para el
+supuesto en que el empresario decide que una actividad, que no
+es normal y específica, debe ser contratada con terceros, debe
+preocuparse con quienes contrata. Este deber colateral, de
+origen legal, tiene su fundamento en la buena fe y en la
+sociabilidad que es requerida en este tipo de contratos, por
+-8-
+lo tanto demanda disponer de los medios razonable para asegu￾rarse de que el otro contratante es una persona que cumple con
+la ley laboral.
+8°) Que la mencionada interpretación estricta que
+lleva a la conclusión de que el servicio de limpieza no es una
+actividad normal y específica condice con los precedentes de
+esta Corte, que ha dicho que, para que surja la solidaridad,
+debe existir una unidad técnica de ejecución entre la empresa
+y su contratista, conforme a la implícita remisión que hace la
+norma en debate al art. 6 del mismo ordenamiento laboral
+(Fallos: 316:713, 1609; 318:366, 1382; 319:1114; 322: 440;
+323:2552).
+Los tribunales deben conformar sus decisiones a las
+sentencias de la Corte dictadas en casos similares, en virtud
+de su condición de intérprete supremo de la Constitución Na￾cional y de las leyes dictadas en consecuencia (Fallos: 307:
+1094; 312:2007; 319:2061; 320:1660, 1821; 321:2294, 3201;
+323:3083; 325:1515; 326:1138, entre muchos otros).
+Esta interpretación además, es coherente con todo el
+sistema de derecho vigente, ya que no hay responsabilidad más
+allá de los límites señalados.
+9°) Que la exégesis que se sostiene no desvirtúa los
+propósitos protectorios de la norma legal.
+Ello es así, porque la protección del trabajador
+debe ser armonizada con otros bienes, valores y principios,
+como la propiedad, la seguridad jurídica y libertad de ejercer
+una industria lícita. En este aspecto, la descentralización de
+actividades de la empresa es lícita en el ordenamiento
+jurídico argentino y constituye una de las opciones que tienen
+las empresas para decidir su organización. En cambio, las
+A. 1589. XXXVIII.
+RECURSO DE HECHO
+Ajis de Caamaño, María Rosa y otros c/
+Lubeko S.R.L. y/o Yacimientos Petrolíferos
+Fiscales S.A.
+-9-
+empresas no pueden desnaturalizar esta actividad mediante la
+utilización de figuras jurídicas simuladas, fraudulentas, o
+con una evidente conexidad que lleven a la frustración de los
+derechos del trabajador. Tampoco pueden, de acuerdo al art. 30
+de la Ley de Contrato de Trabajo, contratar sin controlar en
+los términos que fija la ley. En estos casos, los jueces deben
+procurar la defensa activa del crédito del trabajador, pero lo
+que no puede hacerse, porque no se ajusta a la Constitución,
+es transformar la excepción en regla y derivar
+responsabilidades automáticas por la sola presencia de un
+contrato con terceros.
+10) Que la sentencia apelada prescinde de que no
+basta, a efectos de la asignación de responsabilidad solidaria
+la índole coadyuvante o necesaria de la actividad para el
+desenvolvimiento empresario. Máxime cuando también se ha
+acreditado que los actores eran dependientes de Lubeko S.R.L.,
+sin vinculación laboral propia con Yacimientos Petrolíferos
+Fiscales Sociedad Anónima y no se ha alegado ni probado que
+exista vinculación y/o participación económica o jurídica
+entre las codemandadas, más allá del contrato de prestación de
+servicios de limpieza, mantenimiento y maestranza invocado por
+los reclamantes en el escrito inicial. En tales condiciones,
+se advierte que el fallo impugnado extendió desmesuradamente
+el ámbito de aplicación de la norma de un modo que su texto no
+consiente, desnaturalizando su contenido al asignarle un
+significado que excede inaceptablemente sus fines, y que por
+eso debe ser descartado.
+11) Que, en función de lo expuesto, cabe concluir
+que lo resuelto guarda nexo directo e inmediato con las ga￾rantías constitucionales que se invocan como vulneradas (art.
+15 de la ley 48), por lo que corresponde su descalificación
+-10-
+como acto jurisdiccional en los términos de conocida doctrina
+de esta Corte sobre arbitrariedad.
+Por ello, y lo concordemente dictaminado por la señora
+Procuradora Fiscal subrogante, se declara procedente la queja
+y el recurso extraordinario interpuestos y se deja sin efecto
+la sentencia apelada. Con costas. Vuelvan los autos al tribu￾nal de origen a fin de que, por quien corresponda, se dicte un
+nuevo pronunciamiento con arreglo al presente. Agréguese
+la queja al principal. Reintégrese el depósito de fs. 34.
+Notifíquese y, oportunamente, remítase. RICARDO LUIS LOREN￾ZETTI - CARLOS S. FAYT.
+ES COPIA
+DISI-//-
+A. 1589. XXXVIII.
+RECURSO DE HECHO
+Ajis de Caamaño, María Rosa y otros c/
+Lubeko S.R.L. y/o Yacimientos Petrolíferos
+Fiscales S.A.
+-11-
+-//-DENCIA DEL SEÑOR MINISTRO DOCTOR DON JUAN CARLOS MAQUEDA
+Considerando:
+1°) Que los antecedentes relevantes de la causa han
+sido relatados en forma adecuada en el dictamen de la señora
+Procuradora Fiscal subrogante, a cuyos términos corresponde
+remitir en razón de brevedad.
+2°) Que, no obstante que las cuestiones traídas a
+conocimiento de esta Corte Ctales las relacionadas con los
+alcances asignados a una norma de derecho común y la conside￾ración de las particulares circunstancias de la causaC son
+ajenas, por su naturaleza, a la esfera del recurso extraordi￾nario, en el sub examine corresponde hacer excepción a dicho
+principio con sustento en la doctrina de la arbitrariedad.
+3°) Que ello es así pues, con arreglo al precedente
+de Fallos: 322:440 (considerandos 2°, 3° y 5° y sus citas, en
+lo pertinente), resulta descalificable la sentencia que ex￾tiende desmesuradamente el ámbito de aplicación del art. 30 de
+la Ley de Contrato de Trabajo de un modo que su texto no
+consiente, desnaturalizando su contenido al asignarle un sig￾nificado que excede inaceptablemente sus fines y que por ello
+debe ser descartado.
+4°) Que esa circunstancia se produce en el caso
+habida cuenta de que, tal como claramente surge del contenido
+de los votos que fundaron la decisión recurrida y Cconcorde￾menteC lo advierte el dictamen de la señora Procuradora Fiscal
+subrogante antes citado, el tribunal a quo resolvió mediante
+consideraciones dogmáticas y con prescindencia del texto
+expreso de la norma examinada, el que remite, en rigor, a la
+contratación o subcontratación de Atrabajos o servicios
+correspondientes a la actividad normal y específica propia del
+-12-
+establecimiento, dentro o fuera de su ámbito@ (cfr. fs. 334/336
+vta. y cap. III, tercer párrafo, del dictamen citado).
+5°) Que, en tales condiciones, se da la relación
+directa e inmediata entre lo debatido y resuelto y las garan￾tías constitucionales invocadas.
+Por ello, habiendo dictaminado la señora Procuradora
+Fiscal subrogante, se hace lugar a la queja, se declara pro￾cedente el recurso extraordinario y se deja sin efecto la
+sentencia apelada con el alcance indicado. Con costas (art. 68
+del Código Procesal Civil y Comercial de la Nación). Agréguese
+la queja al principal. Reintégrese el depósito acreditado a
+fs. 34. Vuelvan los autos al tribunal anterior a efectos de
+que, según corresponda, dicte un nuevo fallo con arreglo al
+presente. Notifíquese y, oportunamente, remítase. JUAN CARLOS
+MAQUEDA.
+ES COPIA
+Recurso de hecho interpuesto por Y.P.F. S.A., representada por la Dra. Gabriela
+Altuna, con el patrocinio del Dr. Hernán Pérez Boiani
+Tribunal de origen: Cámara Federal de Apelaciones de Comodoro Rivadavia
+Tribunales que intervinieron con anterioridad: Juzgado Federal de Primera Instancia
+de Comodoro Rivadavia
