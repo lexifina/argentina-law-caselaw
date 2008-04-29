@@ -1,0 +1,81 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 2008-04-29
+expediente: "R. 271. XLII"
+caratula: "Recurso de hecho deducido por la ac￾tora en la causa Roldán de Nicolini, Blanca Lelia c/ Brodsky, Luis Jaime"
+id_documento: 6425951
+source: https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6425951
+source_copy: https://web.archive.org/web/20220308052648id_/https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6425951
+text_source: text layer of the PDF published by the Secretaría de Jurisprudencia (CSJN)
+---
+R. 271. XLII.
+RECURSO DE HECHO
+Roldán de Nicolini, Blanca Lelia c/ Brodsky,
+Luis Jaime.
+-1-
+Buenos Aires, 29 de abril de 2008
+Vistos los autos: "Recurso de hecho deducido por la ac￾tora en la causa Roldán de Nicolini, Blanca Lelia c/ Brodsky,
+Luis Jaime", para decidir sobre su procedencia.
+Considerando:
+Que los agravios planteados por la actora en el
+recurso extraordinario, cuya denegación dio origen a la queja
+en examen, vinculados a la base de cálculo de la indemnización
+del art. 245 de la Ley de Contrato de Trabajo y al modo en que
+fue aplicado el criterio seguido por esta Corte en la causa
+"Vizzoti" (Fallos 327:3677), encuentran respuesta en el
+dictamen de la señora Procuradora Fiscal, a cuyos fundamentos
+y conclusiones se remite en lo pertinente.
+Que respecto de las demás cuestiones planteadas, la
+mencionada apelación es inadmisible (art. 280 del Código Pro￾cesal Civil y Comercial de la Nación).
+Por ello, se hace lugar parcialmente a la queja, se de￾clara procedente el recurso extraordinario y se revoca la
+sentencia apelada con arreglo a lo indicado, con costas por su
+orden. Vuelvan los autos al tribunal de origen a fin de que,
+por quien corresponda, se dicte nuevo pronunciamiento con
+arreglo a lo expresado. Notifíquese, acumúlese la queja
+-//-
+-2-
+-//-al principal y, oportunamente, remítase. RICARDO LUIS
+LORENZETTI (en disidencia parcial)- ELENA I. HIGHTON de NO￾LASCO - CARLOS S. FAYT (en disidencia parcial)- ENRIQUE SAN￾TIAGO PETRACCHI - JUAN CARLOS MAQUEDA - E. RAUL ZAFFARONI.
+ES COPIA
+DISI-//-
+R. 271. XLII.
+RECURSO DE HECHO
+Roldán de Nicolini, Blanca Lelia c/ Brodsky,
+Luis Jaime.
+-3-
+-//-DENCIA PARCIAL DEL SEÑOR PRESIDENTE DOCTOR DON RICARDO
+LUIS LORENZETTI Y DEL SEÑOR MINISTRO DOCTOR DON CARLOS S. FAYT
+Considerando:
+1°) Que la Sala VI de la Cámara Nacional de Apela￾ciones del Trabajo, al modificar parcialmente la sentencia de
+primera instancia, redujo el monto de condena. Contra dicho
+pronunciamiento la parte actora interpuso el recurso extraor￾dinario cuya denegación dio origen a la presente queja.
+2°) Que las sentencias de la Corte Suprema han de
+ceñirse a las circunstancias dadas cuando se dicten, aunque
+sean sobrevivientes a la interposición del recurso extraordi￾nario (Fallos: 315:466 y su cita; 319:2485, entre otros).
+3°) Que la doctrina del tribunal sobre los requisitos
+jurisdiccionales ha subrayado que la subsistencia de éstos es
+comprobable de oficio y que su desaparición importa la del
+poder de juzgar (Fallos: 308:1489; 317:318, entre otros).
+4°) Que es también doctrina de la Corte Suprema que
+determinadas conductas posteriores a la deducción del recurso
+son incompatibles con éste e importan su desistimiento tácito
+(Fallos: 297:40; 298:84; 303:658 y 995, entre muchos otros).
+5°) Que no cabe asignar otra interpretación a la
+liquidación practicada por la parte actora después de deducida
+esta queja, en la cual se determina el crédito según los
+importes del resarcimiento en los términos de la sentencia de
+la alzada, al posterior inicio del trámite de ejecución con la
+consiguiente traba de embargo sobre un inmueble del demandado
+y a la solicitud de que se ordene el cumplimiento de los
+recaudos previos a la subasta (fs. 266/267, 276/286, 287 de
+los autos principales), todo ello sin reserva ni aclaración de
+ninguna naturaleza (doctrina de Fallos: 315:466 y su cita).
+Por ello, y habiendo dictaminado la señora Procuradora
+-4-
+Fiscal subrogante, se desestima la queja. Notifíquese y, pre￾via devolución de los autos principales, archívese. RICARDO
+LUIS LORENZETTI - CARLOS S. FAYT.
+ES COPIA
+Recurso de hecho interpuesto por la parte actora, representada por el doctor Ángel
+Pucciano
+Tribunal de origen: Sala VI de la Cámara Nacional de Apelaciones del Trabajo
+Tribunales que intervinieron con anterioridad: Juzgado Nacional de Primera Instan￾cia del Trabajo N° 33
