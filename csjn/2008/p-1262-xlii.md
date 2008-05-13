@@ -1,0 +1,289 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 2008-05-13
+expediente: "P. 1262. XLII"
+caratula: ""
+id_documento: 6440241
+source: https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6440241
+source_copy: https://web.archive.org/web/20220302171506id_/https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6440241
+text_source: text layer of the PDF published by the Secretaría de Jurisprudencia (CSJN)
+---
+P. 1262. XLII.
+ORIGINARIO
+Pla, Hugo Alfredo y otros c/ Chubut,
+Provincia del y otros s/ amparo.
+-1-
+Buenos Aires, 13 de mayo de 2008
+Autos y Vistos; Considerando:
+1°) Que a fs. 1/11, Hugo Alfredo Pla, Daniel Petrone,
+Miguel Raúl Guerreiro, Osvaldo Diez, Cristina Elizarán, Emilio
+Thalman, Sergio Bargetto, Claudia Riccardi, Marisa Cristina
+Bendinelli, Mélida Carmen Araujo, Silvia Cristófaro, Daniel
+Otal, Jorge Andreassi, María Elisa Frati y Daniel Zuliani, por
+derecho propio, domiciliados algunos en la Provincia del
+Chubut y otros en la de Río Negro, deducen acción de amparo
+ante el Juzgado Federal de Primera Instancia de San Carlos de
+Bariloche, en los términos de los arts. 41 y 43 de la
+Constitución Nacional y de la ley 25.675.
+Dirigen su pretensión contra la Provincia del Chubut
+(Dirección de Recursos Hídricos), la Provincia de Río Negro
+(Departamento Provincial de Aguas), y el Estado Nacional
+(Instituto Nacional del Agua, dependiente de la Subsecretaría
+de Recursos Hídricos del Ministerio de Planificación Federal,
+Inversión Pública y Servicios), a fin de "detener el daño
+ambiental que viene produciéndose en la cuenca internacional
+del Río Puelo especialmente sobre el río Azul y el río
+Quemquemtreu...", que compromete Csegún sostienenC el Parque
+Nacional Lago Puelo y la Reserva de Biosfera Transfronteriza
+Andino Norpatagónica y que afecta el equilibrio de sus eco￾sistemas.
+Responsabilizan a los demandados por la omisión en
+realizar las tareas de gestión apropiadas para la cuenca, la
+falta de coordinación entre los distintos niveles estatales, y
+la negligencia en que habrían incurrido Csegún arguyenC en las
+obras efectuadas, al llevarlas a cabo sin planificación y sin
+los correspondientes estudios de impacto ambiental. Tal estado
+de cosas ha ocasionado Csegún dicenC reiteradas crecidas de la
+cuenca, y periódicas inundaciones en la zona desde hace varios
+-2-
+años, situación que se ha agravado en la última década.
+Solicitan que se ordene a los demandados que, en un
+plazo de sesenta días elaboren un plan de gestión, con la
+participación de todos los sectores involucrados y con un
+examen exhaustivo de las situaciones antrópicas que impactan
+en la administración del recurso afectado, según lo dispuesto
+por los arts. 19, 20 y 21 de la ley 25.675.
+Piden, que una vez efectuada esa labor se inicien en
+forma urgente las obras que se necesitan para prevenir,
+mitigar y remediar los efectos provocados por las inundacio￾nes.
+Explican que cuando las inundaciones no son el re￾sultado de un hecho natural sino que obedecen a causas antró￾picas, corresponde al derecho regular las conductas e imponer
+las sanciones que correspondan. Sostienen que, en el presente
+caso, aquéllas fueron causadas por obras mal hechas sobre el
+río Puelo que agravaron la situación existente, tanto las
+realizadas por Recursos Hídricos de la Provincia del Chubut,
+como las llevadas a cabo en su momento por el Departamento
+Provincial de Aguas de la Provincia de Río Negro.
+Asimismo entienden, que las omisiones en que han
+incurrido dichas provincias y el Estado Nacional Cal no haber
+implementado un plan de gestión integral, y no haber coordi￾nado el actuar entre los distintos niveles de gobiernoC, ge￾nera la consiguiente responsabilidad en virtud de las obliga￾ciones que les imponen las normas nacionales y las constitu￾ciones provinciales que al efecto citan.
+Además del reclamo de recomposición del medio am￾biente, demandan que se fije una indemnización por el daño
+ambiental generado. Al respecto sostienen que tanto las obras
+mal realizadas, como las omisiones en que habrían incurrido
+las Administraciones demandadas, configuran un actuar antiju-
+P. 1262. XLII.
+ORIGINARIO
+Pla, Hugo Alfredo y otros c/ Chubut,
+Provincia del y otros s/ amparo.
+-3-
+rídico que genera responsabilidad, y que determina que se
+deban recomponer las cosas a su estado anterior, o que se
+hagan efectivas las indemnizaciones previstas para el Fondo de
+Compensación Ambiental, según la previsión contenida en el
+art. 28 de la ley 25.675. Asimismo reclaman que se les reparen
+los daños y perjuicios que han sufrido como consecuencia de
+las inundaciones de manera individual.
+Requieren, por último, el dictado de medidas caute￾lares, por medio de las cuales se ordene a los organismos
+competentes CRecursos Hídricos de la Provincia del Chubut,
+Departamento Provincial de Aguas de Río Negro, Instituto Na￾cional de Agua, Defensa Civil, BomberosC, que en un plazo de
+10 días implementen un sistema de "alerta temprana", bajo [la]
+gestión del Instituto Nacional del Agua, con el objetivo de
+dar aviso efectivo a los vecinos a fin de minimizar los daños
+que las crecientes de los ríos pudiesen provocar. Solicitan
+que en el caso de admitirse la medida, se comunique de manera
+individual a los interesados, sobre el potencial riesgo que
+producen las crecientes, y se les haga saber de manera
+específica los procedimientos que se deben llevar a cabo, qué
+medios de comunicación existen, cuál es el organigrama pre￾visto, y quiénes son los responsables asignados.
+Piden, también, con carácter de medida innovativa
+"...la suspensión de toda obra en la Cuenca del Río Puelo, que
+no responda a un instrumento de planificación en la gestión
+integral de la cuenca..."; a fin de evitar, según exponen, los
+graves perjuicios ambientales que han provocado las obras
+realizadas en estado de emergencia, y sin planificación
+alguna.
+Solicitan además que en el mismo carácter, se ordene
+la suspensión de toda actividad, permiso o autorización de
+actividades antrópicas nuevas en el ámbito de la cuenca, hasta
+-4-
+la línea de máxima creciente de los ríos y acuíferos invo￾lucrados, hasta tanto las nuevas actividades puedan ser veri￾ficadas en el marco del Plan de Gestión Integral de la Cuenca.
+Especialmente requieren que se suspenda el otorgamiento de
+autorizaciones para nuevos asentamientos humanos, nuevos
+establecimientos de servicios o productivos, aprovechamientos
+forestales, nuevas edificaciones y toda otra actividad que
+pudiere agravar la situación ante las crecidas de los ríos
+involucrados. El fundamento legal de esta cautelar Csegún
+sostienenC "encuentra su correlato en los principios de pre￾vención y precautorio establecidos por la ley 25.675" (v. fs.
+1 y 1 vta.).
+2°) Que a fs. 14 el juez federal interviniente de￾claró su incompetencia para conocer en el caso, de conformidad
+con el dictamen del Fiscal (fs. 13), en razón de ser parte dos
+provincias argentinas y concurrir con ellas en el proceso el
+Estado Nacional.
+3°) Que en primer lugar es necesario precisar los
+objetos que abarca esta acción de amparo.
+Así, frente a la negligencia y omisión que se en￾dilga a los demandados, la acción se dirige a lograr por un
+lado el cese del daño ambiental en la cuenca internacional del
+río Puelo, la elaboración de un plan de gestión con la
+participación de todos los sectores involucrados, la realiza￾ción de las obras necesarias para prevenir y remediar los
+efectos de las inundaciones, y, en defecto de la recomposición
+del daño ambiental, se hagan efectivas las indemnizaciones
+previstas para el Fondo de Compensación Ambiental.
+Por otro, los actores pretenden la reparación de los
+daños y perjuicios que dicen haber sufrido en forma indi￾vidual, como consecuencia del daño ambiental que denuncian.
+4°) Que como bien lo sostiene la señora Procuradora
+P. 1262. XLII.
+ORIGINARIO
+Pla, Hugo Alfredo y otros c/ Chubut,
+Provincia del y otros s/ amparo.
+-5-
+Fiscal a fs. 38/40, la acumulación objetiva de pretensiones
+resulta improcedente, pues no se configuran los supuestos que
+permitirían admitir ese temperamento en el marco de la juris￾dicción prevista en el artículo 117 de la Constitución Nacio￾nal. Este es el criterio del Tribunal que surge de las consi￾deraciones dadas en el fallo de esta Corte recaído en la causa
+M.1569.XL "Mendoza, Beatriz Silvia y otros c/ Estado Nacional
+y otros s/ daños y perjuicios - daños derivados de la
+contaminación ambiental del Río Matanza-Riachuelo", sentencia
+del 20 de junio de 2006, y sus citas, y que resultan aplica￾bles al sub lite.
+5°) Que sólo el primer grupo de las pretensiones
+referidas Cenunciadas en el considerando 3° precedenteC,
+constituye una cuestión de naturaleza federal que determinaría
+la competencia originaria de esta Corte, en tanto concierne a
+la preservación, protección y recomposición de un recurso
+ambiental, cuya afectación adquiere, en el caso, carácter
+interjurisdiccional.
+6°) Que corresponde señalar que la cuenca del río
+Azul está ubicada en el extremo noroeste de la Provincia del
+Chubut, y en el extremo suroeste de la Provincia de Río Negro.
+El área de las cuencas de los ríos Quemquemtreu y Azul
+totaliza unos 350 km2. Integra el sistema de la cuenca del río
+Puelo, cuyas nacientes se encuentran en territorio argentino y
+su curso inferior en Chile, y desagua en el Océano Pacífico.
+7°) Que en ese marco se debe poner de resalto que el
+art. 3° de la ley 25.688 Cdel Régimen de Gestión Ambiental
+de AguasC establece que las cuencas hídricas son una "...uni￾dad ambiental de gestión del recurso", y se consideran indi￾visibles. Asimismo el art. 4° de esa legislación prevé para las
+cuencas interjurisdiccionales los comités de cuencas hídricas
+-6-
+Ca los que le asigna una determinada competencia geográficaC,
+con la misión de asesorar a la autoridad competente en materia
+de recursos hídricos, y colaborar en la gestión ambiental
+sustentable.
+8°) Que, en el caso, el comité actuante es la Auto￾ridad de Cuenca del Río Azul ("ACRA") Ca la cual se integra el
+sistema de la cuenca del río PueloC, constituida por las
+provincias del Chubut y de Río Negro en diciembre de 1997, en
+el marco de un convenio de cooperación técnica con el objetivo
+de ejecutar el estudio para el ordenamiento y desarrollo de la
+cuenca hidrográfica del río Azul, así como la ejecución de las
+obras hidráulicas (v. prueba documental 41).
+9°) Que establecida así la interjurisdiccionalidad de
+la cuenca, y ante la indivisibilidad legalmente determinada,
+es preciso señalar que en el sub lite Cen el estrecho marco de
+conocimiento que ofrece el expediente en esta etapa, y sin
+perjuicio de lo que pudiese resolverse en el futuro según los
+elementos que se incorporen a la causaC se configuraría
+también el hecho de que la afectación que se invoca, y su
+consecuente superación, revestiría carácter interjurisdic￾cional.
+En efecto, según se denuncia, las obras construidas
+provocarían un incremento de la velocidad del agua que corre
+por el cauce, lo que, unido a los antrópicos direccionamientos
+que se denuncian, generarían excesivos desbordes en la cuenca
+del río Puelo, que impactarían de manera negativa en el Parque
+Nacional Lago Puelo y en la Reserva de Biosfera
+Transfronteriza Andino Norpatagónica, situada en la frontera
+con la República de Chile (v. informe del INA, reproducido en
+la nota periodística, adjuntada como prueba documental 40).
+10) Que, frente a ello, es necesario concluir que en
+el caso se encuentra acreditado Ccon el grado de convicción
+P. 1262. XLII.
+ORIGINARIO
+Pla, Hugo Alfredo y otros c/ Chubut,
+Provincia del y otros s/ amparo.
+-7-
+suficiente que tal denuncia exige para su valoraciónC, que el
+acto, omisión o situación producida provocaría degradación o
+contaminación en recursos ambientales interjurisdiccionales
+(art. 7, ley 25.675), extremo que determina que la cuestión
+planteada deba quedar radicada en la jurisdicción originaria
+de esta Corte, prevista en el artículo 117 citado, por
+presentarse el presupuesto federal que la habilita (conf.
+C.1732.XL "Confederación General del Trabajo CC.G.T.C Consejo
+Directivo de la C.G.T. Regional Santiago del Estero c/ Tucu￾mán, Provincia de y Estado Nacional s/ amparo", sentencia del
+20 de septiembre de 2005 (Fallos: 328:3480); arg. causas A.
+1977.XLI "Asociación Civil para la Defensa y Promoción del
+Cuidado del Medio Ambiente y Calidad de Vida c/ San Luis,
+Provincia de y otros s/ amparo", sentencia del 4 de julio de
+2006 (Fallos: 329:2469); A.40.XLII "ASSUPA c/ San Juan, Pro￾vincia de y otros s/ daños y perjuicios", sentencia del 25 de
+septiembre de 2007; A.1722.XLII "Asociación Argentina de Abo￾gados Ambientalistas c/ Buenos Aires, Provincia de y otros s/
+acción de recomposición y saneamiento del río Reconquista",
+sentencia del 8 de abril de 2008.
+11) Que, esa declaración, en cambio, no debe ser
+extendida a las pretensiones que tienen por objeto la indem￾nización de los daños y perjuicios que los actores dicen haber
+sufrido en forma individual, por lo que los reclamos de esa
+naturaleza deberán ser reformulados ante los tribunales que
+resulten competentes; cuya determinación surgirá según que se
+demande al Estado Nacional, a quien como se ha dicho,
+únicamente corresponde litigar ante la jurisdicción federal
+(art. 116 de la Constitución Nacional; ley 48, arts. 2°, inc.
+6, y 12; ley 1893, art. 111, inc. 5°), o a los estados pro￾vinciales, que en esta materia Cque se relaciona con aspectos
+del derecho público provincial, vinculado con el poder de
+-8-
+policía de los estados localesC sólo pueden ser demandados,
+con arreglo a lo dispuesto por los arts. 121, 122 y 124 de la
+Constitución Nacional, ante sus propios tribunales (Fallos:
+318:992 y M.1569.XL "Mendoza, Beatriz Silvia y otros c/ Estado
+Nacional y otros s/ daños y perjuicios Cdaños derivados de la
+contaminación ambiental del Río Matanza-RiachueloC", pro￾nunciamiento del 20 de junio de 2006).
+12) Que el trámite que ha de imprimirse a la acción
+de recomposición no puede ser el del amparo, pues las medidas
+probatorias que deberán llevarse a cabo exigen un marco pro￾cesal de conocimiento más amplio, de modo que resulta adecuada
+la aplicación del régimen ordinario (Fallos: 270:69; 312:2103,
+entre muchos otros y arg. A.1274.XXXIX "Asociación de
+Superficiarios de la Patagonia c/ Y.P.F. S.A. y otros s/ daño
+ambiental", pronunciamiento del 13 de julio de 2004 (Fallos:
+327:2967); arg. causa S.472.XLI "San Luis, Provincia de c/
+Consejo Vial Federal s/ amparo", pronunciamiento del 27 de
+marzo de 2007 (Fallos: 330:1279).
+13) Que cabe precisar que corresponde citar al Con￾sejo Federal de Medio Ambiente, en carácter de tercero inte￾resado, en virtud de la específica competencia que en la ma￾teria le atribuyen los arts. 17, 18, 23 y 24 y concordantes de
+la ley 25.675.
+14) Que los actores requieren el dictado de tres
+medidas cautelares, la primera tendiente a que los organismos
+competentes implementen un sistema de "alerta temprana" con el
+propósito de prevenir a los pobladores de la zona respecto de
+las futuras inundaciones; y dos medidas innovativas, de
+gestión integral una, y la otra dirigida a suspender todo
+permiso o autorización de nuevas actividades antrópicas en la
+cuenca hídrica.
+En forma previa a su consideración, y en mérito al
+P. 1262. XLII.
+ORIGINARIO
+Pla, Hugo Alfredo y otros c/ Chubut,
+Provincia del y otros s/ amparo.
+-9-
+tiempo que ha transcurrido desde la elaboración de los infor￾mes que los actores han acompañado con carácter de prueba
+documental Cque datan del año 2004C, resulta necesario que se
+dé estricto cumplimiento al requerimiento efectuado a fs. 41,
+ya que, más allá de las afirmaciones de fs. 43 Cy a la carga
+probatoria a la que allí se hace referenciaC, la pretensión de
+que se adopten medidas de carácter cautelar, exige a quien las
+pide aportar los elementos que permitan pronunciarse al
+respecto.
+Por ello, se resuelve: I.- Declarar la competencia ori￾ginaria del Tribunal con respecto a las pretensiones concer￾nientes al cese y prevención del daño ambiental colectivo, y a
+la preservación, protección y recomposición de la cuenca del
+río Puelo y su ecosistema, y, en defecto de ésta, la que
+persigue que se hagan efectivas las indemnizaciones previstas
+por el Fondo de Compensación Ambiental; II.- Correr traslado
+de la demanda interpuesta, que tramitará por la vía del pro￾ceso ordinario, por el término de sesenta días a las provin￾cias del Chubut y Río Negro, y al Estado Nacional; III.- Citar
+como tercero interesado, en los términos de la ley 25.675, y
+según la previsión contenida en el art. 90 del Código Procesal
+Civil y Comercial de la Nación, y por el término de sesenta
+días, al Consejo Federal de Medio Ambiente; IV.- Establecer
+que en forma previa a la consideración de las medidas
+cautelares pedidas, deberán los actores dar cumplimiento al
+requerimiento efectuado a fs. 41; V.- Declarar la
+incompetencia de la Corte para conocer en las pretensiones de
+indemnización de daños y perjuicios. Notifíquese a la actora
+por cédula que se confeccionará por Secretaría, comuníquese
+-//-
+-10-
+-//- esta decisión al señor Procurador General de la Nación, y
+líbrense los oficios pertinentes a fin de comunicar los
+traslados y citaciones ordenadas. RICARDO LUIS LORENZETTI -
+ELENA I. HIGHTON de NOLASCO - CARLOS S. FAYT - ENRIQUE SAN￾TIAGO PETRACCHI - JUAN CARLOS MAQUEDA.
+ES COPIA
+Profesionales intervinientes: Dr. Omar Daniel Juana
