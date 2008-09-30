@@ -1,0 +1,361 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 2008-09-30
+expediente: "M. 1594. XLIII"
+caratula: "Murillo, Héctor Octavio c/ Compibal"
+saij_id: FA08000288
+source: https://www.saij.gob.ar/corte-suprema-justicia-nacion-federal-ciudad-autonoma-buenos-aires-murillo-hector-octavio-compibal-fa08000288-2008-09-30/123456789-882-0008-0ots-eupmocsollaf
+source_pdf: https://www.saij.gob.ar/descarga-archivo?guid=rstuvwfa-llos-comp-uest-o08000288pdf&name=08000288.PDF
+text_source: text layer of the SAIJ PDF (texto-doc) (secondary source: SAIJ, Ministerio de Justicia)
+---
+M. 1594. XLIII.
+RECURSO DE HECHO
+Murillo, Héctor Octavio c/ Compibal S.R.L. y
+otro.
+-1-
+Buenos Aires, 30 de septiembre de 2008
+Vistos los autos "Recurso de hecho deducido por Roux
+Ocefa S.A. en la causa Murillo, Héctor Octavio c/ Compibal
+S.R.L. y otro@, para decidir sobre su procedencia.
+Considerando:
+Que el recurso extraordinario, cuya denegación dio
+origen a esta queja, no cumple con el requisito de fundamen￾tación autónoma, ni refuta todos y cada uno de los fundamentos
+de la sentencia apelada.
+Por ello, se desestima la queja. Declárase perdido el
+depósito de fs. 80. Hágase saber y, oportunamente, archívese.
+RICARDO LUIS LORENZETTI (en disidencia)- ELENA I. HIGHTON de
+NOLASCO - ENRIQUE SANTIAGO PETRACCHI - JUAN CARLOS MAQUEDA -
+E. RAUL ZAFFARONI - CARMEN M. ARGIBAY.
+ES COPIA
+DISI-//-
+-2-
+M. 1594. XLIII.
+RECURSO DE HECHO
+Murillo, Héctor Octavio c/ Compibal S.R.L. y
+otro.
+-3-
+-//-DENCIA DEL SEÑOR PRESIDENTE DOCTOR DON RICARDO LUIS
+LORENZETTI
+Considerando:
+1°) Que la Sala VI de la Cámara Nacional de Apela￾ciones del Trabajo, al revocar la sentencia de primera ins￾tancia, responsabilizó en los términos del art. 30 de la Ley
+de Contrato de Trabajo a Roux Ocefa S.A. por deudas indemni￾zatorias, salariales y entrega de certificaciones reclamadas
+por un trabajador contra su empleadora, la cual prestaba el
+servicio de comedor para el personal en el laboratorio de
+especialidades medicinales que aquélla explota. Contra dicho
+pronunciamiento la codemandada vencida interpuso el recurso
+extraordinario cuya denegación motivó la presente queja.
+2°) Que el juez que votó en primer término sostuvo
+que el servicio de comedor se hallaba ubicado en la planta de
+la demandada y era una actividad integrada a la empresa para
+satisfacer necesidades propias y permanentes de los empleados
+que resultaba necesaria para alcanzar el logro del objeto de
+la recurrente. La magistrada que se expidió en segundo lugar
+afirmó que no estaba probada que Compibal S.R.L., empleadora
+del actor, prestara idéntico servicio para otras empresas sino
+que, por el contrario estaba subordinada a la apelante, a
+punto tal que, cuando ésta puso fin al vínculo contractual
+entre ambas todos los trabajadores de la concesionaria fueron
+despedidos. En ese orden de ideas, aseveró que más allá de la
+distinción que en abstracto pudiera efectuarse entre la ela￾boración de productos medicinales y los servicios de alimen￾tación, en el caso no estaba acreditado que Roux Ocefa S.A.
+hubiera circunscripto la actividad normal y específica propia
+de su establecimiento de modo que autorizase a separar con￾ceptualmente de ella el servicio de comedor desarrollado den￾tro de sus dependencias.
+-4-
+3°) Que atento a las consideraciones vertidas en el
+voto que sustenta la posición contraria, corresponde destacar
+que la apelante expone claramente las cuestiones constitucio￾nales que se intentan someter a conocimiento del Tribunal
+(Fallos: 303:1674; 306:1453; 310:450) y refuta debidamente los
+fundamentos decisivos del pronunciamiento con sustento en
+doctrina de esta Corte.
+4°) Que los agravios de la recurrente suscitan
+cuestión federal bastante para su consideración por la vía
+intentada, pues lo resuelto no constituye una derivación ra￾zonada del derecho vigente con aplicación a las circunstancias
+comprobadas de la causa.
+5°) Que para descalificar una sentencia por causa de
+arbitrariedad en el razonamiento legal se debe efectuar un
+análisis de los defectos lógicos que justifican tan excepcio￾nalísima conclusión. Esta no tiene por objeto convertir a la
+Corte en un tribunal de tercera instancia ordinaria, ni co￾rregir fallos equivocados o quoern. Td1s 0 t .b83 0 Td
+8TJ
+5.31 0 Td
+[(c)10]TJ
+]TJ
+[(l)10]TJ
+2.36 0 Td
+[(d)10]TJ
+[(e)10]TJ
+ ra ,TJ
+]TJ
+[(0]T(.)20]TJ
+[1e)1(o)]TJ
+1.36 0 Td
+[(q)]TJ
+0.6 J
+[(s)10]TJ
+[(c)10]TJ
+[( Td
+[(d)r
+-35.66 -1.81 TD
+[(r)]T6 J
+[(s)10]TJ
+[(
+0.6 0 Td
+[(a)]TJ
+[(l)]TJ
+1
+[(i)]TJ
+[(s)]TJ
+1.2 0 Td6 J
+[(s)10[(n)]TJ
+1.8 0 Td
+[(a)]TJ
+6 J
+[(s)10]TJ
+[(c)
+[(r)]TJ
+[(d)]TJ
+[(s)]TJTJ
+[(n)]TJJ
+[(n)]TJ
+-35.06
+1.2 0 Td
+[(n)]TJ J
+[(s)10
+1.2 0 Tx[(n)]TJ
+[(s)]TJ
+1.2 0 T[(e)]TJd
+[(s)]]TJ
+[(s)]TJ -1.81 T.38 0 Td
+[(r)]TJ
+[(a)]TJl.83 0 Td
+[(c)],(a)]TJ
+6 J
+[(s)10
+[(o)]TJ
+[(r)]TJ36 0 Td
+[(qB0>Tj
+/F1 1 Tf
+1 0 Td
+[4J
+[(b)]TJ
+[(a)]TJ
+[(d)]J
+[(e)]TJ
+i(n)]TJ
+5.59 0 Td
+i)]TJ
+1.89 0 Td
+[(c)]TJ
+
+[(s)]TJ
+[(t)]TJ]TJ
+[(0]T(.)20]T
+[(s)]TJ
+[(t)]TJ
+2.4 0TJ
+[<E1>]T 0 (c)]TJ
+1.8 0 Td
+[(t)]TJ
+[((s)]TJ
+[(t)]TJc[(t)]TJ
+2.4 0 Td[(s)]TJ
+1.2 0 Td0 Ti)]TJ
+[(v)]TJ
+[(o)]TJ
+1.8 0 Td
+ 0 (c)]TJ
+f)]TJ
+[(e)]TJ
+[(d)]TJ
+[(ezl)]TJ
+1
+[(i)]TJ
+[(s)]TJ
+
+[(r)]TJ
+[(a)]TJ
+[(z)]TJ
+1.8 0 Td
+[(o)]TJ
+[(n)Td
+[(o)]TJ
+[(b)]]T 0 (c)]TJ
+
+[(i)]TJ0 Ti)]TJ
+[u[(o)]TJ
+[(r)]TJJ
+[(b)]TJq)]TJ
+0.0 Ti coCnastiv os
+funadas nuc at-xgeei dac-xc
+M. 1594. XLIII.
+RECURSO DE HECHO
+Murillo, Héctor Octavio c/ Compibal S.R.L. y
+otro.
+-5-
+cable, inválida o es corregida por razones de principios
+coherentes y consistentes, que resulten constitucionalmente
+fundados. Es que la magna labor de administrar justicia no se
+basa en la sola voluntad o en el derecho libremente aplicado,
+sino en leyes, ya que nadie está sobre ellas, siendo que
+nuestra Constitución estableció un Poder Judicial integrado
+por jueces que actúan conforme a reglas que la comunidad debe
+conocer, y a las que deben ajustarse para que las soluciones
+sean previsibles, todo lo cual esta Corte debe hacer respetar
+porque constituyen un elemento de la garantía constitucional
+del debido proceso.
+6°) Que en el caso se trata de determinar si una
+entidad que tiene como objeto la elaboración de productos
+medicinales debe responder por las deudas laborales de empre￾sarios con quienes contrató la prestación del servicio de
+comedor para el personal. Para este supuesto de hecho resulta
+aplicable el art. 30 de la Ley de Contrato de Trabajo, con￾forme con el cual quienes cedan total o parcialmente a otro el
+establecimiento o explotación habilitado a su nombre, con￾traten o subcontraten, cualquiera sea el acto que le dé ori￾gen, trabajos o servicios correspondientes a la actividad
+normal y específica propia del establecimiento, dentro o fuera
+de su ámbito, deben exigir el adecuado cumplimiento de las
+normas relativas al trabajo y los organismos de seguridad
+social y son solidariamente responsables por tales obligacio￾nes.
+En consecuencia, corresponde establecer si la deci￾sión impugnada está dentro del campo de las opciones inter￾pretativas legítimas o, por el contrario, no constituye una
+derivación razonada de la regla de derecho aplicable.
+7°) Que el fundamento del art. 30 de la Ley de Con￾trato de Trabajo es el principio protectorio de los derechos
+-6-
+del trabajador, que recepta la Constitución Nacional y ha sido
+aplicado reiteradamente por esta Corte (Fallos: 315: 1059,
+1216; 319:3040; 327:3677, 3753, 4607, entre muchos otros). La
+referida tutela se concreta, en este caso, en una regla de
+derecho que establece la solidaridad obligacional pasiva, con
+la finalidad de ampliar la garantía respecto del crédito del
+dependiente.
+8°) Que la norma citada establece un primer requisito
+que es la existencia de un supuesto delimitado por sub￾contratación o contratación de trabajos o servicios que co￾rrespondan a su actividad normal y específica. En el presente
+caso, no se trata de cesión total o parcial del estableci￾miento ni tampoco de subcontrato, sino de la simple contrata￾ción de servicios prestados por un tercero. En la cesión del
+establecimiento se trata de una modificación subjetiva por
+cambio de la figura del empleador, pero los créditos y deudas
+se transmiten como una posición contractual global, lo que
+justifica la solidaridad pasiva del cedente y del cesionario.
+En el subcontrato, hay un contrato principal y uno derivado lo
+que permite al acreedor del subcontratista accionar contra el
+deudor del contrato principal, dada la coincidencia de objetos
+y dependencia unilateral.
+En cambio, cuando se trata de un contrato que cele￾bra una parte con otra, la regla es que no hay acción directa
+de los empleados la segunda respecto de la primera, porque se
+aplica el principio del efecto relativo. Las múltiples con￾trataciones que puede realizar una empresa con terceros, están
+sujetas a la responsabilidad limitada que deriva de lo pactado
+entre ellos y de la circunstancia de que ningún acuerdo que
+celebre una de ellas con terceros puede perjudicarla (art.
+1195 del Código Civil).
+La interpretación estricta de esa norma es clara
+M. 1594. XLIII.
+RECURSO DE HECHO
+Murillo, Héctor Octavio c/ Compibal S.R.L. y
+otro.
+-7-
+toda vez que es una excepción a la regla general del derecho
+común. Pero también dentro del sistema de la propia ley labo￾ral, es evidente que el citado art. 30 contempla supuestos que
+guardan cierta analogía, y por ello es necesario interpretar
+que la contratación en el caso de una actividad normal y
+específica, debe tener alguna relación con los supuestos de
+subcontrato, es decir, con actividades propias que se delegan
+con dependencia unilateral. La lógica de esta norma es evi￾dente, ya que no es posible responsabilizar a un sujeto por
+las deudas laborales que tengan las empresas que contrate,
+aunque los bienes o servicios sean necesarios o coadyuvantes
+para la actividad que desempeñe, porque en tal caso habría de
+responder por las deudas laborales de los proveedores de luz,
+teléfono, aire acondicionado, informática, publicidad, servi￾cios educativos, alimentación, vigilancia, gerenciamiento, y
+muchos otros.
+Una interpretación laxa borraría toda frontera entre
+la delegación laboral, en la que predomina el control sobre el
+hacer de la persona, con los vínculos de colaboración
+gestoria, en los que el control, aunque existe, es sobre la
+prestación. La subordinación jurídica, económica y técnica del
+trabajador se da, en el caso, respecto del prestatario del
+servicio de comedor, quien, por otra parte, es el titular del
+interés, lo que es claramente diferente de la delegación
+gestoria en la que no se da ninguno de esos elementos.
+Por lo tanto, en los supuestos de contratos con
+terceros, la solidaridad se produce cuando se trata de una
+actividad normal y específica, entendiéndose por tal aquélla
+inherente al proceso productivo.
+Esta calificación es relevante y no ha sido preci￾sada por el fallo en recurso, con lo cual extendió ilegítima￾mente la interpretación, ya que subsumió en la regla un su-
+-8-
+puesto de hecho no previsto por ella.
+91) Que la mencionada interpretación estricta que
+lleva a la conclusión de que el servicio de comedor, no es una
+actividad normal y específica, condice con los precedentes de
+esta Corte, que ha dicho que, para que surja la solidaridad,
+debe existir una unidad técnica de ejecución entre la empresa
+y su contratista, conforme a la implícita remisión que hace la
+norma en debate al art. 6 del mismo ordenamiento laboral
+(Fallos: 316:713, 1609; 318:366, 1382; 319:1114; 322:440;
+323:2552).
+A ello, cabe añadir que la regulación legal no im￾plica que todo empresario deba responder por las relaciones
+laborales que tengan todos aquellos otros empresarios con
+quienes establece contratos que hacen a la cadena de comer￾cialización Cya se trate de bienes o serviciosC, máxime frente
+a la gran variedad de contratos que se generan actualmente en
+el seno de las relaciones interempresariales y el vasto campo
+comercial de las relaciones que así se manifiestan. Puede
+señalarse, a modo de ejemplo, los contratos de concesión,
+distribución, franquicia, "engineering", fabricación de
+partes, accesorios, etc. y su posterior venta, entre muchos
+otros (Fallos: 316:713, 1609).
+Los tribunales deben conformar sus decisiones a las
+sentencias de la Corte dictadas en casos similares, en virtud
+de su condición de intérprete supremo de la Constitución Na￾cional y de las leyes dictadas en consecuencia (Fallos:
+307:1094; 312:2007; 319:2061; 320:1660, 1821; 321:2294, 3201;
+323:3085; 325:1515; 326:1138, entre muchos otros).
+Esta interpretación además, es coherente con todo el
+sistema de derecho vigente, ya que no hay responsabilidad más
+allá de los límites señalados.
+10) Que la exégesis que se sostiene no desvirtúa los
+M. 1594. XLIII.
+RECURSO DE HECHO
+Murillo, Héctor Octavio c/ Compibal S.R.L. y
+otro.
+-9-
+propósitos protectorios de la norma legal.
+Ello es así, porque la protección del trabajador
+debe ser armonizada con otros bienes, valores y principios,
+como la propiedad, la seguridad jurídica y libertad de ejercer
+una industria lícita. En este aspecto, la descentralización de
+actividades de la empresa es lícita en el ordenamiento
+jurídico argentino y constituye una de las opciones que tienen
+las empresas para decidir su organización. En cambio, las
+empresas no pueden desnaturalizar esta actividad mediante la
+utilización de figuras jurídicas simuladas, fraudulentas, o
+con una evidente conexidad que lleven a la frustración de los
+derechos del trabajador. Tampoco pueden, de acuerdo al art. 30
+de la Ley de Contrato de Trabajo, contratar sin controlar en
+los términos que fija la ley. En estos casos, los jueces deben
+procurar la defensa activa del crédito del trabajador, pero lo
+que no puede hacerse, porque no se ajusta a la Constitución,
+es transformar la excepción en regla y derivar
+responsabilidades automáticas por la sola presencia de un
+contrato con terceros.
+11) Que la sentencia apelada prescinde de que no
+basta, a efectos de la asignación de responsabilidad solidaria
+la índole coadyuvante o necesaria de la actividad para el
+desenvolvimiento empresario. Máxime cuando también se ha
+acreditado que el actor era dependiente del otro codemandado
+sin vinculación laboral propia con el laboratorio recurrente y
+no se ha alegado ni probado que exista vinculación y/o par￾ticipación económica o jurídica entre las litisconsortes más
+allá del contrato de prestación de servicios de comedor invo￾cado en el escrito inicial. En tales condiciones, se advierte
+que el fallo impugnado extendió desmesuradamente el ámbito de
+aplicación de la norma de un modo que su texto no consiente,
+desnaturalizando su contenido al asignarle un significado que
+-10-
+excede inaceptablemente sus fines, y que por eso debe ser
+descartado.
+12) Que, en función de lo expuesto, cabe concluir
+que lo resuelto guarda nexo directo e inmediato con las ga￾rantías constitucionales que se invocan como vulneradas (art.
+15 de la ley 48), por lo que corresponde su descalificación
+como acto jurisdiccional en los términos de conocida doctrina
+de esta Corte sobre arbitrariedad.
+Por ello, se declara procedente la presentación directa y
+el recurso extraordinario interpuestos y se deja sin efecto la
+sentencia apelada. Con costas. Remítase la queja al tribunal
+de origen a fin de que sea agregada a los autos principales y
+se dicte, por quien corresponda, un nuevo pronunciamiento con
+arreglo al presente. Reintégrese el depósito de fs. 80.
+Notifíquese y, oportunamente, remítase. RICARDO LUIS
+LORENZETTI.
+ES COPIA
+Recurso de hecho interpuesto por Roux Ocefa S.A., representada por los Dres. José
+Luis Caputo y Gregorio Badeni.
+Tribunal de origen: Sala VI - Cámara Nacional de Apelaciones del Trabajo
+Tribunales anteriores: Juzgado Nacional de Primera Instancia del Trabajo N° 80.
