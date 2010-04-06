@@ -1,0 +1,55 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 2010-04-06
+expediente: "C. 20. XLV"
+caratula: ""
+id_documento: 6823101
+source: https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6823101
+source_copy: https://web.archive.org/web/20220401191733id_/https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=6823101
+text_source: text layer of the PDF published by the Secretaría de Jurisprudencia (CSJN)
+---
+C. 20. XLV.
+RECURSO DE HECHO
+Carregal, César Hugo y otro c/ De la Riva,
+Guillermo Horacio y otro.
+Año del Bicentenario
+-1-
+Buenos Aires, 6 de abril de 2010
+Autos y Vistos; Considerando:
+1°) Que por providencia del secretario se difirió la
+consideración de la presente queja hasta tanto se acreditara
+la concesión del beneficio de litigar sin gastos en la
+instancia ordinaria y se hizo saber a la parte que debía in￾formar periódicamente al Tribunal respecto de la tramitación
+del incidente mencionado, bajo apercibimiento de declarar la
+caducidad de la instancia (fs. 21).
+2°) Que al no haber cumplido con esa carga procesal
+durante un lapso superior al previsto por el art. 310, inciso
+21, del Código Procesal Civil y Comercial de la Nación, esta
+Corte declaró la caducidad de la instancia a fs. 39, sin que
+la administradora de la sucesión del recurrente Cque solicita
+la revisión de lo resueltoC haya invocado razones válidas que
+justifiquen su actitud de no informar en los términos referi￾dos.
+3°) Que tal información no podía tener otro objetivo
+que demostrar interés en mantener viva la instancia y evitar
+una eventual declaración de caducidad, por lo que al no estar
+justificada la razón para incumplir la carga procesal aludida,
+corresponde rechazar la incidencia planteada, máxime cuando la
+parte había suministrado anteriormente la información que se
+le había requerido (conf. escritos de fs. 24, 25 y 28).
+41) Que, por lo demás, el hecho de que se hubiese
+suscitado un conflicto de competencia entre los magistrados
+que estaban a cargo de los juzgados donde tramitaban el pro￾ceso sucesorio del coejecutado y la ejecución hipotecaria
+deducida contra el causante que obstaba a la prosecución del
+trámite del beneficio de litigar sin gastos que habían ini￾ciado ambos demandados, no relevaba a la administradora de la
+-2-
+sucesión Cque ya se había presentado en la presente causaC del
+deber de informar al Tribunal sobre el estado en el que se
+encontraba el mencionado incidente.
+Por ello, se desestima el recurso de reposición inter￾puesto a fs. 45/46. Notifíquese y archívese. RICARDO LUIS
+LORENZETTI - ELENA I. HIGHTON de NOLASCO - E. RAUL ZAFFARONI -
+CARMEN M. ARGIBAY.
+ES COPIA
+Recurso de hecho interpuesto por Guillermo Horacio De la Riva, en su calidad de
+coejecutado, con el patrocinio letrado del Dr. Manuel Pardi.
+Tribunal de origen: Sala A de la Cámara Nacional de Apelaciones en lo Civil.
+Tribunales que intervinieron con anterioridad: Juzgado Nacional de Primera Instan￾cia en lo Civil n° 80.
