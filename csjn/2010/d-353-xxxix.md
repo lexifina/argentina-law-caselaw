@@ -1,0 +1,26 @@
+---
+court: Corte Suprema de Justicia de la Nación
+date: 2010-08-10
+expediente: "D. 353. XXXIX"
+caratula: "Recurso de hecho deducido por la Defensora Oficial de Ramón Guillermo Domínguez en la causa Domínguez, Ramón Guillermo s/ uso de documento de identidad falso -causa nº 1099-"
+saij_id: FA10984979
+source: https://www.saij.gob.ar/corte-suprema-justicia-nacion-federal-ciudad-autonoma-buenos-aires-dominguez-ramon-guillermo-uso-documento-identidad-falso-causa-n-1099-fa10984979-2010-08-10/123456789-979-4890-1ots-eupmocsollaf
+text_source: SAIJ texto-completo (secondary source: SAIJ, Ministerio de Justicia)
+---
+D. 353. XXXIX. RECURSO DE HECHO Domínguez, Ramón Guillermo s/ uso de documento de identidad falso -causa nº 1099-.
+Buenos Aires, 10 de agosto de 2010 Vistos los autos: "Recurso de hecho deducido por la Defensora Oficial de Ramón Guillermo Domínguez en la causa Domínguez, Ramón Guillermo s/ uso de documento de identidad falso -causa nº 1099-", para decidir sobre su procedencia.
+Considerando:
+Que el recurso extraordinario cuya denegación originó la presente queja, es inadmisible (art. 280 del Código Procesal Civil y Comercial de la Nación).
+Por ello, se desestima la queja. Intímese a la parte recurrente a que dentro del quinto día, acompañe copia de la resolución que concede el beneficio de litigar sin gastos o efectúe el depósito que dispone el art. 286 del Código Procesal Civil y Comercial de la Nación, en el Banco de la Ciudad de Buenos Aires, a la orden de esta Corte y bajo apercibimiento de ejecución. Hágase saber y archívese. RICARDO LUIS LORENZETTI (según su voto) - ELENA I. HIGHTON de NOLASCO - CARLOS S. FAYT (según su voto)- ENRIQUE SANTIAGO PETRACCHI - JUAN CARLOS MAQUEDA (en disidencia) - E. RAUL ZAFFARONI (en disidencia)- CARMEN M. ARGIBAY.
+VOTO DEL SEÑOR PRESIDENTE DOCTOR DON RICARDO LUIS LORENZETTI Y DEL SEÑOR MINISTRO DOCTOR DON CARLOS S. FAYT Considerando:
+1) Que el Tribunal Oral en lo Criminal Federal de Formosa resolvió, en lo que aquí interesa, condenar a Ramón Guillermo Domínguez -por considerarlo coautor del delito de falsedad ideológica de instrumento público previsto en el art. 292, primer párrafo, del Código Penal- a la pena de un año de prisión, declarándolo reincidente por primera vez.
+2) Que el representante del Ministerio Público Fiscal dedujo recurso de casación que fue concedido. La Sala II de la Cámara de Casación, casó la sentencia y condenó al imputado a la pena de tres años de prisión al entender que correspondía subsumir el hecho en el segundo párrafo de la norma citada (falsificación de documento público destinado a acreditar la identidad de las personas).
+Dicha decisión motivó la interposición del recurso extraordinario por parte de la defensora pública oficial subrogante, el que rechazado, dio lugar a la presente queja.
+3) Que en su apelación federal la defensa se agravió por considerar que el fallo de la Cámara de Casación se encontraba "sustentado en la opinión dogmática de los señores magistrados" y, por ello, carecía de la debida fundamentación al no haberse demostrado "el nexo lógico" entre lo que se afirmaba y el derecho vigente aplicable al caso.
+4) Que en primer lugar corresponde señalar que la decisión del a quo sólo se ha limitado a establecer un cambio en la calificación de la conducta atribuida, materia propia de los jueces de la causa y ajena al remedio extraordinario; a ello cabe agregar que dicha sentencia cuenta con fundamentos suficientes, lo que impide su descalificación como acto judicial.
+5) Que, por otra parte, esta Corte advierte que en la instancia casatoria no se ha celebrado la audiencia de visu prevista en el art. 41, inciso 20, del Código Penal; esta circunstancia, empero, tampoco conduce en el caso a la habilitación de la vía federal.
+En efecto, para que la omisión de dicha diligencia resulte atendible, debe demostrarse el perjuicio concreto -que en el sistema actual de enjuiciamiento penal- irroga al imputado mayor de edad el no haber sido oído en sede de recurso. Máxime como, cuando en la especie, el aumento de pena dispuesto por el tribunal revisor resulta estrictamente de la aplicación del mínimo de la escala penal prevista para la nueva calificación por la cual aquél fue condenado.
+Por ello, se desestima la queja. Intímese a la parte recurrente a que dentro del quinto día, acompañe copia de la resolución que concede el beneficio de litigar sin gastos o efectúe el depósito que dispone el art. 286 del Código Procesal Civil y Comercial de la Nación, en el Banco de la Ciudad de Buenos Aires, a la orden de esta Corte y bajo apercibimiento de ejecución. Hágase saber y archívese. RICARDO LUIS LORENZETTI - CARLOS S. FAYT.
+DISIDENCIA DE LOS SEÑORES MINISTROS DOCTORES DON JUAN CARLOS MAQUEDA Y DON E. RAÚL ZAFFARONI Considerando:
+Que al caso resultan aplicables, en lo pertinente, las consideraciones vertidas en la causa R.1695.XLI "Rivero, Fernando Gabriel s/ causa nº 5745" (voto del juez Zaffaroni), sentencia del 11 de agosto de 2009, a cuyos fundamentos y conclusiones corresponde remitirse en razón de brevedad.
+Por ello, se declara procedente el recurso extraordinario y se deja sin efecto la sentencia apelada. Hágase saber y remítanse los autos al tribunal de origen. JUAN CARLOS MAQUEDA - E. RAUL ZAFFARONI.
