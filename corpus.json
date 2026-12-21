@@ -1,0 +1,12 @@
+{
+  "path": "argentina/national/caselaw",
+  "corpus": "ar/national/caselaw",
+  "name": "Argentina: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "coverage": "1,944 decisions of the Corte Suprema de Justicia de la Nación, one file and one commit each, dated the day decided, from 1957-11-22 to 2026-07-02",
+  "history_from": "1957-11-22",
+  "record_note": "Court decisions, not laws. The terms the decisions are reused under are in LICENSE."
+}
